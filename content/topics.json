@@ -1,0 +1,156 @@
+{
+ "channel": "evidence-check",
+ "rules": "Beginner how-to video. Calm, plain, honest. No medical claims; for health topics advise asking a doctor or pharmacist. No invented stats, prices or brand claims. No Shorts. Affiliate link only if a real owned page fits; otherwise none.",
+ "topics": [
+  {
+   "id": 1,
+   "title": "What does clinically proven actually mean",
+   "status": "pending"
+  },
+  {
+   "id": 2,
+   "title": "How to spot a fake review",
+   "status": "pending"
+  },
+  {
+   "id": 3,
+   "title": "How to read a study headline without being fooled",
+   "status": "pending"
+  },
+  {
+   "id": 4,
+   "title": "Correlation vs causation in plain words",
+   "status": "pending"
+  },
+  {
+   "id": 5,
+   "title": "What is a placebo and why it matters",
+   "status": "pending"
+  },
+  {
+   "id": 6,
+   "title": "How to check who paid for a study",
+   "status": "pending"
+  },
+  {
+   "id": 7,
+   "title": "What does peer reviewed mean",
+   "status": "pending"
+  },
+  {
+   "id": 8,
+   "title": "How to tell a source from a sales page",
+   "status": "pending"
+  },
+  {
+   "id": 9,
+   "title": "How to check a health claim in 5 minutes",
+   "status": "pending"
+  },
+  {
+   "id": 10,
+   "title": "What is a testimonial and why it is weak evidence",
+   "status": "pending"
+  },
+  {
+   "id": 11,
+   "title": "How to read a before and after photo carefully",
+   "status": "pending"
+  },
+  {
+   "id": 12,
+   "title": "Small study vs large study: what changes",
+   "status": "pending"
+  },
+  {
+   "id": 13,
+   "title": "What is a meta-analysis in plain words",
+   "status": "pending"
+  },
+  {
+   "id": 14,
+   "title": "How to find the original source of a claim",
+   "status": "pending"
+  },
+  {
+   "id": 15,
+   "title": "What does natural mean on a label",
+   "status": "pending"
+  },
+  {
+   "id": 16,
+   "title": "How to spot urgency tricks in ads",
+   "status": "pending"
+  },
+  {
+   "id": 17,
+   "title": "What is an anecdote and why it is not data",
+   "status": "pending"
+  },
+  {
+   "id": 18,
+   "title": "How to check an expert's credentials",
+   "status": "pending"
+  },
+  {
+   "id": 19,
+   "title": "Why a percent change can mislead",
+   "status": "pending"
+  },
+  {
+   "id": 20,
+   "title": "Relative risk vs absolute risk explained",
+   "status": "pending"
+  },
+  {
+   "id": 21,
+   "title": "How to read a supplement fact panel",
+   "status": "pending"
+  },
+  {
+   "id": 22,
+   "title": "How to spot cherry-picked results",
+   "status": "pending"
+  },
+  {
+   "id": 23,
+   "title": "What is a conflict of interest",
+   "status": "pending"
+  },
+  {
+   "id": 24,
+   "title": "How to check a quote is real",
+   "status": "pending"
+  },
+  {
+   "id": 25,
+   "title": "Why one study is not the final answer",
+   "status": "pending"
+  },
+  {
+   "id": 26,
+   "title": "How to use PubMed to look something up",
+   "status": "pending"
+  },
+  {
+   "id": 27,
+   "title": "What does FDA approved mean vs FDA registered",
+   "status": "pending"
+  },
+  {
+   "id": 28,
+   "title": "How to spot a fake expert photo or name",
+   "status": "pending"
+  },
+  {
+   "id": 29,
+   "title": "How to tell news from sponsored content",
+   "status": "pending"
+  },
+  {
+   "id": 30,
+   "title": "How to ask a doctor or pharmacist about a claim",
+   "status": "pending"
+  }
+ ]
+}
