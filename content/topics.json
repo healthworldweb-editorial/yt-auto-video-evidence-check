@@ -35,7 +35,8 @@
   {
    "id": 6,
    "title": "How to check who paid for a study",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-05T14:25:31Z"
   },
   {
    "id": 7,
