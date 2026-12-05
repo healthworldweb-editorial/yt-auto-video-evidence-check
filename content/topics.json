@@ -29,7 +29,8 @@
   {
    "id": 5,
    "title": "What is a placebo and why it matters",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-05T08:30:07Z"
   },
   {
    "id": 6,
@@ -155,6 +156,78 @@
    "id": 30,
    "title": "How to ask a doctor or pharmacist about a claim",
    "status": "pending"
+  },
+  {
+   "id": 31,
+   "title": "How to spot funded bias in research",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 32,
+   "title": "What is an open access journal",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 33,
+   "title": "How to check if a trial was registered",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 34,
+   "title": "What does statistically significant mean",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 35,
+   "title": "How to read a forest plot",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 36,
+   "title": "What is a control group in simple terms",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 37,
+   "title": "How to check drop out rates in studies",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 38,
+   "title": "What is a double blind study",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 39,
+   "title": "How to spot a recycled stock photo",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 40,
+   "title": "What is animal testing data vs human trials",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 41,
+   "title": "How to check a health app's privacy policy",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 42,
+   "title": "What is peer review delay and why it happens",
+   "status": "pending",
+   "links": false
   }
  ]
 }
