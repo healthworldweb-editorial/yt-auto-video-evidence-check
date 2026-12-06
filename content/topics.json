@@ -53,7 +53,8 @@
   {
    "id": 9,
    "title": "How to check a health claim in 5 minutes",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-06T14:20:50Z"
   },
   {
    "id": 10,
