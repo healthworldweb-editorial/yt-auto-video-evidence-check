@@ -125,7 +125,8 @@
   {
    "id": 21,
    "title": "How to read a supplement fact panel",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-10T15:17:23Z"
   },
   {
    "id": 22,
