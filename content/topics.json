@@ -155,7 +155,8 @@
   {
    "id": 26,
    "title": "How to use PubMed to look something up",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-12T08:59:35Z"
   },
   {
    "id": 27,
@@ -318,6 +319,78 @@
   {
    "id": 54,
    "title": "How to check publication bias in a review",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 55,
+   "title": "How to spot extrapolation in health claims",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 56,
+   "title": "How to check if a survey sample was biased",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 57,
+   "title": "What is a risk ratio and how to read it",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 58,
+   "title": "How to spot missing data in a research paper",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 59,
+   "title": "What is a crossover trial in simple terms",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 60,
+   "title": "How to check funding sources on a medical site",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 61,
+   "title": "What does an odds ratio actually mean",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 62,
+   "title": "How to spot logical fallacies in wellness ads",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 63,
+   "title": "What is publication bias in plain terms",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 64,
+   "title": "How to check if a health statistic is outdated",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 65,
+   "title": "What is a systematic review in simple words",
+   "status": "pending",
+   "links": false
+  },
+  {
+   "id": 66,
+   "title": "How to spot loaded questions in health surveys",
    "status": "pending",
    "links": false
   }
