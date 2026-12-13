@@ -179,7 +179,8 @@
   {
    "id": 30,
    "title": "How to ask a doctor or pharmacist about a claim",
-   "status": "pending"
+   "status": "used",
+   "used_at": "2026-12-13T14:42:22Z"
   },
   {
    "id": 31,
