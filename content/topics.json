@@ -192,8 +192,9 @@
   {
    "id": 32,
    "title": "What is an open access journal",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-14T09:56:12Z"
   },
   {
    "id": 33,
