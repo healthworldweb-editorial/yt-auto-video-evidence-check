@@ -199,8 +199,9 @@
   {
    "id": 33,
    "title": "How to check if a trial was registered",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-14T15:26:40Z"
   },
   {
    "id": 34,
