@@ -227,8 +227,9 @@
   {
    "id": 37,
    "title": "How to check drop out rates in studies",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-15T20:41:49Z"
   },
   {
    "id": 38,
