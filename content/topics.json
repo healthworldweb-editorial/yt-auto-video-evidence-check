@@ -213,8 +213,9 @@
   {
    "id": 35,
    "title": "How to read a forest plot",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-15T09:34:06Z"
   },
   {
    "id": 36,
