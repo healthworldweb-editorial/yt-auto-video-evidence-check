@@ -241,8 +241,9 @@
   {
    "id": 39,
    "title": "How to spot a recycled stock photo",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-16T14:17:30Z"
   },
   {
    "id": 40,
