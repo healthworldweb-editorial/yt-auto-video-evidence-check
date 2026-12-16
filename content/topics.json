@@ -248,8 +248,9 @@
   {
    "id": 40,
    "title": "What is animal testing data vs human trials",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-16T19:58:20Z"
   },
   {
    "id": 41,
