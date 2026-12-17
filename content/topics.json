@@ -255,8 +255,9 @@
   {
    "id": 41,
    "title": "How to check a health app's privacy policy",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-17T08:19:40Z"
   },
   {
    "id": 42,
