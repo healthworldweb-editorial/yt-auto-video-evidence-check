@@ -269,8 +269,9 @@
   {
    "id": 43,
    "title": "How to spot an unregistered clinical trial",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-17T19:57:55Z"
   },
   {
    "id": 44,
