@@ -262,8 +262,9 @@
   {
    "id": 42,
    "title": "What is peer review delay and why it happens",
-   "status": "pending",
-   "links": false
+   "status": "used",
+   "links": false,
+   "used_at": "2026-12-17T14:16:49Z"
   },
   {
    "id": 43,
