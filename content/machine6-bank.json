@@ -1,8 +1,63 @@
 {
  "channel": "evidence-check",
  "machine": "machine6",
- "note": "Weight-loss bank for products HSU does not cover. Rows from the master Semrush bank (v17, 2026-12-29). A video may only publish when its product has an exact saved link in content/machine6-links.json.",
+ "note": "Weight-loss bank for products HSU does not cover. 'fits' is the content-limit gate: only entries asking what the offer is, how its label reads, its price and terms, and how to check them may publish. Master-bank rows (v17, 2026-12-29) about side effects, ingredients or a verdict are kept with fits=false and a reason. A video may only publish when its product has an exact saved link in content/machine6-links.json.",
  "entries": [
+  {
+   "id": "m6-101",
+   "status": "pending",
+   "product": "Glucotrust",
+   "question": "Where can you see the GlucoTrust price and the package options before you pay?",
+   "keyword": "",
+   "volume": "",
+   "source": "GlucoTrust offer page, https://getglucotrust.co/ (checked 2026-12-30: $69 price line, one/three/six-bottle packages, shipping covered on 3 or 6 bottles, 60-day money-back guarantee stated as no-questions-asked, bonus packages with the 90 or 180-day supply)",
+   "fits": true,
+   "fit_reason": "The offer page prints a price and offers one, three and six-bottle packages; the question is where a buyer sees each one before paying."
+  },
+  {
+   "id": "m6-102",
+   "status": "pending",
+   "product": "Glucotrust",
+   "question": "What should you check about shipping on a GlucoTrust multi-bottle order?",
+   "keyword": "",
+   "volume": "",
+   "source": "GlucoTrust offer page, https://getglucotrust.co/ (checked 2026-12-30: $69 price line, one/three/six-bottle packages, shipping covered on 3 or 6 bottles, 60-day money-back guarantee stated as no-questions-asked, bonus packages with the 90 or 180-day supply)",
+   "fits": true,
+   "fit_reason": "The offer page says shipping is covered on the three and six-bottle packages; a buyer should confirm it on the order screen."
+  },
+  {
+   "id": "m6-103",
+   "status": "pending",
+   "product": "Glucotrust",
+   "question": "How do you read the GlucoTrust 60-day money-back guarantee in plain words?",
+   "keyword": "",
+   "volume": "",
+   "source": "GlucoTrust offer page, https://getglucotrust.co/ (checked 2026-12-30: $69 price line, one/three/six-bottle packages, shipping covered on 3 or 6 bottles, 60-day money-back guarantee stated as no-questions-asked, bonus packages with the 90 or 180-day supply)",
+   "fits": true,
+   "fit_reason": "The offer page states a 60-day money-back guarantee described as no-questions-asked; the question is what that means in practice, not whether the product works."
+  },
+  {
+   "id": "m6-104",
+   "status": "pending",
+   "product": "Glucotrust",
+   "question": "What does the GlucoTrust page say about the bonus packages, and where should a buyer check it?",
+   "keyword": "",
+   "volume": "",
+   "source": "GlucoTrust offer page, https://getglucotrust.co/ (checked 2026-12-30: $69 price line, one/three/six-bottle packages, shipping covered on 3 or 6 bottles, 60-day money-back guarantee stated as no-questions-asked, bonus packages with the 90 or 180-day supply)",
+   "fits": true,
+   "fit_reason": "The offer page ties bonuses to the 90 and 180-day supply; the question is where that is stated and what a buyer should confirm."
+  },
+  {
+   "id": "m6-105",
+   "status": "pending",
+   "product": "Glucotrust",
+   "question": "How do you check that a GlucoTrust page says the same thing in its price, its terms and its guarantee?",
+   "keyword": "",
+   "volume": "",
+   "source": "GlucoTrust offer page, https://getglucotrust.co/ (checked 2026-12-30: $69 price line, one/three/six-bottle packages, shipping covered on 3 or 6 bottles, 60-day money-back guarantee stated as no-questions-asked, bonus packages with the 90 or 180-day supply)",
+   "fits": true,
+   "fit_reason": "Reading the page's own wording: the same page states a 60-day guarantee and elsewhere calls it 'sixty full months'. The question is how to check wording like that before paying."
+  },
   {
    "id": "m6-001",
    "status": "pending",
@@ -10,7 +65,9 @@
    "question": "What does the Confitrol24 label describe, and what kind of evidence could support its claims?",
    "keyword": "confitrol24",
    "volume": "20",
-   "source": "Semrush-question-bank-through-2026-12-29-v17.csv"
+   "source": "Semrush-question-bank-through-2026-12-29-v17.csv",
+   "fits": true,
+   "fit_reason": "label question: asks what the label describes and what evidence could support it, no product claim"
   },
   {
    "id": "m6-002",
@@ -19,7 +76,9 @@
    "question": "What is the difference between the two components of Total Curve?",
    "keyword": "total curve",
    "volume": "50",
-   "source": "Semrush-question-bank-through-2026-12-29-v17.csv"
+   "source": "Semrush-question-bank-through-2026-12-29-v17.csv",
+   "fits": true,
+   "fit_reason": "label question: asks what the two components are, no product claim"
   },
   {
    "id": "m6-003",
@@ -28,7 +87,9 @@
    "question": "Does a Confitrol24 review distinguish the exact finished formula from evidence about a blend?",
    "keyword": "confitrol24 reviews",
    "volume": "20",
-   "source": "Semrush-question-bank-through-2026-12-29-v17.csv"
+   "source": "Semrush-question-bank-through-2026-12-29-v17.csv",
+   "fits": true,
+   "fit_reason": "evidence question: asks a review to separate the finished formula from a blend, no product claim"
   },
   {
    "id": "m6-004",
@@ -37,7 +98,9 @@
    "question": "What sources and outcomes should a Total Curve review verify separately for the cream and capsules?",
    "keyword": "total curve reviews",
    "volume": "20",
-   "source": "Semrush-question-bank-through-2026-12-29-v17.csv"
+   "source": "Semrush-question-bank-through-2026-12-29-v17.csv",
+   "fits": true,
+   "fit_reason": "evidence question: asks what a review should verify separately, no product claim"
   },
   {
    "id": "m6-005",
@@ -46,7 +109,9 @@
    "question": "Glucotrust side effects?",
    "keyword": "glucotrust side effects",
    "volume": "30",
-   "source": "Semrush-question-bank-through-2026-12-29-v17.csv"
+   "source": "Semrush-question-bank-through-2026-12-29-v17.csv",
+   "fits": false,
+   "fit_reason": "health-outcome question: no current quantified label panel, so it cannot be answered without claims"
   },
   {
    "id": "m6-006",
@@ -55,7 +120,9 @@
    "question": "Glucotrust ingredients?",
    "keyword": "glucotrust ingredients",
    "volume": "90",
-   "source": "Semrush-question-bank-through-2026-12-29-v17.csv"
+   "source": "Semrush-question-bank-through-2026-12-29-v17.csv",
+   "fits": false,
+   "fit_reason": "ingredient-amount question: our lane rejected GlucoTrust for lack of a quantified label panel"
   },
   {
    "id": "m6-007",
@@ -64,7 +131,9 @@
    "question": "What are the side effects of Glucotrust?",
    "keyword": "side effects of glucotrust",
    "volume": "20",
-   "source": "Semrush-question-bank-through-2026-12-29-v17.csv"
+   "source": "Semrush-question-bank-through-2026-12-29-v17.csv",
+   "fits": false,
+   "fit_reason": "health-outcome question: no current quantified label panel, so it cannot be answered without claims"
   },
   {
    "id": "m6-008",
@@ -73,7 +142,9 @@
    "question": "Where can I see the Glucotrust ingredients list?",
    "keyword": "glucotrust ingredients list",
    "volume": "20",
-   "source": "Semrush-question-bank-through-2026-12-29-v17.csv"
+   "source": "Semrush-question-bank-through-2026-12-29-v17.csv",
+   "fits": false,
+   "fit_reason": "ingredient-amount question: our lane rejected GlucoTrust for lack of a quantified label panel"
   },
   {
    "id": "m6-009",
@@ -82,7 +153,9 @@
    "question": "Glucotrust reviews?",
    "keyword": "glucotrust reviews",
    "volume": "480",
-   "source": "Semrush-question-bank-through-2026-12-29-v17.csv"
+   "source": "Semrush-question-bank-through-2026-12-29-v17.csv",
+   "fits": false,
+   "fit_reason": "verdict-by-review question: keep to what the offer is, its label and its terms"
   },
   {
    "id": "m6-010",
@@ -91,7 +164,9 @@
    "question": "Is Glucotrust a scam?",
    "keyword": "glucotrust scam",
    "volume": "20",
-   "source": "Semrush-question-bank-through-2026-12-29-v17.csv"
+   "source": "Semrush-question-bank-through-2026-12-29-v17.csv",
+   "fits": false,
+   "fit_reason": "claim/verdict question: invites a claim we cannot support"
   },
   {
    "id": "m6-011",
@@ -100,7 +175,9 @@
    "question": "Is Glucotrust a scam or legit?",
    "keyword": "glucotrust scam or legit",
    "volume": "20",
-   "source": "Semrush-question-bank-through-2026-12-29-v17.csv"
+   "source": "Semrush-question-bank-through-2026-12-29-v17.csv",
+   "fits": false,
+   "fit_reason": "claim/verdict question: invites a claim we cannot support"
   }
  ]
 }
