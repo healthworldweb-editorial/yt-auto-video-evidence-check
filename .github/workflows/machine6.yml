@@ -212,6 +212,11 @@ jobs:
           echo "MACHINE6 FAIL state not saved: push rejected three times"
           exit 1
 
+      - name: Write spec.json for the backup
+        if: always()
+        continue-on-error: true
+        run: python3 scripts/machine6_spec.py
+
       - name: Backup video to a GitHub release
         if: always()
         continue-on-error: true
@@ -222,5 +227,7 @@ jobs:
           VID=$(python3 -c "import json;print(json.load(open('out/machine6-run.json')).get('video_id',''))" 2>/dev/null)
           [ -n "$VID" ] || exit 0
           ffmpeg -y -loglevel error -ss 2 -i out/video.mp4 -frames:v 1 out/thumb.jpg || true
-          FILES="out/video.mp4"; [ -f out/thumb.jpg ] && FILES="$FILES out/thumb.jpg"
+          FILES="out/video.mp4"
+          [ -f out/thumb.jpg ] && FILES="$FILES out/thumb.jpg"
+          [ -f out/spec.json ] && FILES="$FILES out/spec.json"
           gh release create "v-$VID" $FILES --title "$VID" --notes "Backup of https://youtu.be/$VID" || gh release upload "v-$VID" $FILES --clobber
