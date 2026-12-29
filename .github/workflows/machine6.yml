@@ -111,6 +111,8 @@ jobs:
           print(f"MACHINE6 CAP OK {count} published today (cap {CAP})")
           open(os.environ["GITHUB_OUTPUT"], "a").write("run=yes\n")
           open("out-today-titles.txt", "w").write("\n".join(titles))
+          recent = [((it.get("snippet") or {}).get("title") or "").lower() for it in items]
+          open("out-recent-titles.txt", "w").write("\n".join(t for t in recent if t))
           PY
 
       - name: Select gate (bank question + approved link + same-product check)
@@ -195,9 +197,20 @@ jobs:
         run: |
           git config user.name "yt-auto-video"
           git config user.email "bot@users.noreply.github.com"
-          git add content/machine6-bank.json content/machine6-log.jsonl content/state.json content/topics.json || true
-          git commit -m "machine6 state: $(date -u +%F_%H%M)" || echo "no state change"
-          git push || echo "push failed (non-fatal)"
+          add() { if [ -e "$1" ]; then git add "$1"; fi; }
+          add content/machine6-bank.json
+          add content/machine6-log.jsonl
+          add content/state.json
+          add content/topics.json
+          if git diff --cached --quiet; then echo "no state change"; exit 0; fi
+          git commit -m "machine6 state: $(date -u +%F_%H%M)"
+          for i in 1 2 3; do
+            if git push; then echo "state pushed"; exit 0; fi
+            echo "push rejected (attempt $i); rebasing on origin/main and retrying"
+            git pull --rebase --autostash origin main || true
+          done
+          echo "MACHINE6 FAIL state not saved: push rejected three times"
+          exit 1
 
       - name: Backup video to a GitHub release
         if: always()
