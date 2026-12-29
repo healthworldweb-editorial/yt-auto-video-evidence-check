@@ -15,6 +15,12 @@ name: machine6
 on:
   workflow_dispatch:
 
+# One publisher at a time: a second dispatch waits behind the running one
+# instead of both passing the gates and uploading.
+concurrency:
+  group: machine6
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
