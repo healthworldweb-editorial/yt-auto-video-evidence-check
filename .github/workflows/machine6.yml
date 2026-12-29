@@ -3,13 +3,21 @@ name: machine6
 # Reuses this repo's own secrets: GEMINI_API_KEY, PIXABAY_API_KEY,
 # YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. No new sign-in.
 #
-# Deliberately workflow_dispatch only: no schedule, so nothing runs by itself.
-# Two gates run before any generation or upload:
+# workflow_dispatch only: no schedule, so nothing runs by itself.
+# Gates, in order, each halting green with a literal MACHINE6 HALT line:
 #   1. contract gate  - content/machine6-contract.json must name Free and Lulu
-#                       as signatories; without it the job halts green.
+#                       as signatories.
 #   2. daily cap gate - the channel must have fewer than 4 uploads today (UTC).
-# A third gate stops the run when the next topic's product already published
-# today, so no product goes out twice in one day.
+#   3. select gate    - the next pending question in content/machine6-bank.json
+#                       must have a product with an exact saved link in
+#                       content/machine6-links.json, PRIVACY must be public,
+#                       and that product must not have published today.
+#                       No approved link means no video and no publish.
+# After the upload the first comment is posted in the contract order
+# (approved link, showcase, related article, disclosure last); a comment that
+# cannot be posted sets the video private and fails the run. About 15 minutes
+# later the run checks the video is public and the comment carries the exact
+# link, and only then marks the bank entry used.
 # The old daily-howto-evidence-check workflow stays disabled: one publisher only.
 
 on:
@@ -27,7 +35,7 @@ permissions:
 jobs:
   machine6:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
 
@@ -105,54 +113,19 @@ jobs:
           open("out-today-titles.txt", "w").write("\n".join(titles))
           PY
 
-      - name: Same-product gate (halt green if the next topic's product already went out today)
+      - name: Select gate (bank question + approved link + same-product check)
         if: steps.contract.outputs.run == 'yes' && steps.cap.outputs.run == 'yes'
-        id: product
-        run: |
-          python3 - <<'PY'
-          import json, os, sys
-          try:
-              topics = json.load(open("content/topics.json", encoding="utf-8"))
-              entries = topics if isinstance(topics, list) else topics.get("topics", [])
-              nxt = next((t for t in entries if str(t.get("status", "pending")) == "pending"), None)
-          except Exception as exc:
-              print(f"MACHINE6 HALT fail-closed: cannot read content/topics.json ({type(exc).__name__})")
-              open(os.environ["GITHUB_OUTPUT"], "a").write("run=no\n")
-              sys.exit(0)
-          if nxt is None:
-              print("MACHINE6 HALT no pending topic (topics exhausted)")
-              open(os.environ["GITHUB_OUTPUT"], "a").write("run=no\n")
-              sys.exit(0)
-          product = str(nxt.get("product") or "").strip().lower()
-          if not product:
-              print("MACHINE6 SAME-PRODUCT n/a: next topic has no product field")
-              open(os.environ["GITHUB_OUTPUT"], "a").write("run=yes\n")
-              sys.exit(0)
-          try:
-              today = open("out-today-titles.txt", encoding="utf-8").read().splitlines()
-          except OSError:
-              today = []
-          if any(product in t for t in today):
-              print(f"MACHINE6 HALT product already published today: {product}")
-              open(os.environ["GITHUB_OUTPUT"], "a").write("run=no\n")
-              sys.exit(0)
-          print(f"MACHINE6 PRODUCT OK {product} not published today")
-          open(os.environ["GITHUB_OUTPUT"], "a").write("run=yes\n")
-          PY
+        id: select
+        env:
+          PRIVACY: ${{ vars.PRIVACY || 'private' }}
+        run: python3 scripts/machine6_select.py
 
       - name: Fonts + ffmpeg
-        if: steps.product.outputs.run == 'yes'
+        if: steps.select.outputs.run == 'yes'
         run: for i in 1 2 3; do timeout 240 sh -c 'sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core' && break || sleep 10; done
 
-      - name: Refresh topics (non-fatal)
-        if: steps.product.outputs.run == 'yes'
-        continue-on-error: true
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python3 refresh_topics.py
-
       - name: Make and upload the video
-        if: steps.product.outputs.run == 'yes'
+        if: steps.select.outputs.run == 'yes'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
@@ -160,19 +133,68 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           PRIVACY: ${{ vars.PRIVACY || 'private' }}
-          SCHEDULE_AHEAD: ${{ vars.SCHEDULE_AHEAD || '0' }}
-          SLOT_HOURS_UTC: ${{ vars.SLOT_HOURS_UTC || '7,13,19' }}
+          SCHEDULE_AHEAD: '0'
+          PUBLISH_AT_MINUTES: ''
           CHANNEL_NAME: Evidence Check Editorial
-          BUFFER_DAYS: ${{ vars.BUFFER_DAYS || '3' }}
-          PUBLISH_AT_MINUTES: ${{ vars.PUBLISH_AT_MINUTES || '' }}
-        run: python3 make_video.py
+        run: |
+          set -o pipefail
+          mkdir -p out
+          python3 make_video.py 2>&1 | tee out/make.log
 
-      - name: Save rotation state
-        if: steps.product.outputs.run == 'yes'
+      - name: Resolve the uploaded video id
+        if: steps.select.outputs.run == 'yes'
+        id: upload
+        run: |
+          python3 - <<'PY'
+          import json, os, pathlib, re, sys
+          log = pathlib.Path("out/make.log")
+          text = log.read_text(errors="replace") if log.exists() else ""
+          ids = re.findall(r"UPLOADED https://youtu\.be/([A-Za-z0-9_-]{6,})", text)
+          if not ids:
+              print("MACHINE6 HALT no upload line in the run log; nothing to comment on")
+              open(os.environ["GITHUB_OUTPUT"], "a").write("uploaded=no\n")
+              sys.exit(0)
+          vid = ids[-1]
+          run = json.loads(pathlib.Path("out/machine6-run.json").read_text(encoding="utf-8"))
+          run["video_id"] = vid
+          pathlib.Path("out/machine6-run.json").write_text(
+              json.dumps(run, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+          print(f"MACHINE6 UPLOADED {vid}")
+          open(os.environ["GITHUB_OUTPUT"], "a").write("uploaded=yes\n")
+          PY
+
+      - name: First comment in the contract order (fatal on failure)
+        if: steps.upload.outputs.uploaded == 'yes'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 scripts/machine6_comment.py
+
+      - name: Post-publish check after 15 minutes
+        if: steps.upload.outputs.uploaded == 'yes'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          sleep 900
+          python3 scripts/machine6_verify.py
+
+      - name: Restore the educational topic bank
+        if: always()
+        run: |
+          if [ -f content/topics.json.machine6-backup ]; then
+            mv content/topics.json.machine6-backup content/topics.json
+            echo "restored content/topics.json from the machine6 backup"
+          fi
+
+      - name: Save state (bank, log, video state)
+        if: always()
         run: |
           git config user.name "yt-auto-video"
           git config user.email "bot@users.noreply.github.com"
-          git add content/state.json content/scheduled.json content/used.log content/topics.json || git add content/state.json
+          git add content/machine6-bank.json content/machine6-log.jsonl content/state.json content/topics.json || true
           git commit -m "machine6 state: $(date -u +%F_%H%M)" || echo "no state change"
           git push || echo "push failed (non-fatal)"
 
@@ -183,7 +205,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           [ -f out/video.mp4 ] || { echo "no video, skip backup"; exit 0; }
-          VID=$(python3 -c "import json;print(json.load(open('content/state.json'))['last']['video'].rsplit('/',1)[-1])")
+          VID=$(python3 -c "import json;print(json.load(open('out/machine6-run.json')).get('video_id',''))" 2>/dev/null)
           [ -n "$VID" ] || exit 0
           ffmpeg -y -loglevel error -ss 2 -i out/video.mp4 -frames:v 1 out/thumb.jpg || true
           FILES="out/video.mp4"; [ -f out/thumb.jpg ] && FILES="$FILES out/thumb.jpg"
