@@ -1,0 +1,43 @@
+{
+ "note": "Approved links for machine 6, byte-exact from Moh's saved files. A product may only be published when its 'link' here is a real saved affiliate link. Nothing here is guessed: an empty link halts the run.",
+ "showcase": "https://muse.ai/s/sellhealth-affiliate-showcase-xig709xapxbixxk/PO6Dw__kgWjb0hZSogJWhROPKvPN5SdKG7OeNZlQf5A",
+ "disclosure": "This is an affiliate link: we earn a commission if you buy through it, at no extra cost to you. Not medical advice.",
+ "products": {
+  "Glucotrust": {
+   "display_name": "GlucoTrust",
+   "link": "https://getglucotrust.co/#aff=jemy2050",
+   "source": "Digistore24 owner's saved ledger (offer card #38702), byte-match re-checked 2026-12-22",
+   "related_article": "https://www.healthworldweb.com/glucotrust-review/",
+   "related_article_checked": "2026-12-30, loads with title 'GlucoTrust Review: 9 Honest Facts, Claims & What Research Says (2026)'",
+   "content_limit": "Our own lane rejected GlucoTrust for lack of a current quantified label panel: no ingredient-amount claims, no health-outcome claims. The offer is marketed around blood sugar, so topics stay on what the offer is, how its label and terms read, and how to check it."
+  },
+  "Keyslim Drops": {
+   "display_name": "Keyslim Drops",
+   "link": "https://getkeyslimdrops.cc/vsl1/#aff=jemy2050",
+   "source": "Digistore24 owner's saved ledger, byte-exact",
+   "related_article": "",
+   "bank_rows": 0,
+   "content_limit": "No bank rows yet and no related article: cannot publish until it has a bank and an article."
+  },
+  "Smoothie Diet": {
+   "display_name": "Smoothie Diet",
+   "link": "https://official.smoothiediet.com/#aff=jemy2050",
+   "source": "Digistore24 owner's saved ledger, byte-exact",
+   "related_article": "",
+   "bank_rows": 0,
+   "content_limit": "No bank rows yet and no related article: cannot publish until it has a bank and an article."
+  },
+  "Confitrol24": {
+   "display_name": "Confitrol24",
+   "link": "",
+   "source": "No saved affiliate link in any of Moh's files.",
+   "related_article": ""
+  },
+  "Total Curve": {
+   "display_name": "Total Curve",
+   "link": "",
+   "source": "No saved affiliate link in any of Moh's files.",
+   "related_article": ""
+  }
+ }
+}
