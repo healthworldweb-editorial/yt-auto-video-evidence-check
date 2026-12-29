@@ -1,0 +1,184 @@
+name: machine6
+# Machine 6 for Evidence Check Editorial (UCwDdiO2az28w_tCIp31MiMA).
+# Reuses this repo's own secrets: GEMINI_API_KEY, PIXABAY_API_KEY,
+# YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. No new sign-in.
+#
+# Deliberately workflow_dispatch only: no schedule, so nothing runs by itself.
+# Two gates run before any generation or upload:
+#   1. contract gate  - content/machine6-contract.json must name Free and Lulu
+#                       as signatories; without it the job halts green.
+#   2. daily cap gate - the channel must have fewer than 4 uploads today (UTC).
+# A third gate stops the run when the next topic's product already published
+# today, so no product goes out twice in one day.
+# The old daily-howto-evidence-check workflow stays disabled: one publisher only.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  machine6:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Contract gate (halt green until Free and Lulu have signed)
+        id: contract
+        run: |
+          python3 - <<'PY'
+          import json, os, sys
+          path = "content/machine6-contract.json"
+          try:
+              d = json.load(open(path, encoding="utf-8"))
+          except Exception as exc:
+              print(f"MACHINE6 HALT no signed contract: {path} unreadable ({type(exc).__name__})")
+              open(os.environ["GITHUB_OUTPUT"], "a").write("run=no\n")
+              sys.exit(0)
+          signed = {str(x).strip().lower() for x in (d.get("signed_by") or [])}
+          if not {"free", "lulu"} <= signed:
+              print(f"MACHINE6 HALT contract not signed by Free and Lulu (found {sorted(signed)})")
+              open(os.environ["GITHUB_OUTPUT"], "a").write("run=no\n")
+              sys.exit(0)
+          print(f"MACHINE6 CONTRACT OK signed by {sorted(signed)} on {d.get('signed_on')}")
+          open(os.environ["GITHUB_OUTPUT"], "a").write("run=yes\n")
+          PY
+
+      - name: Daily cap gate (halt green when today already has 4 uploads)
+        if: steps.contract.outputs.run == 'yes'
+        id: cap
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import datetime, json, os, sys, urllib.parse, urllib.request
+          CAP = 4
+          data = urllib.parse.urlencode({
+              "client_id": os.environ["YT_CLIENT_ID"],
+              "client_secret": os.environ["YT_CLIENT_SECRET"],
+              "refresh_token": os.environ["YT_REFRESH_TOKEN"],
+              "grant_type": "refresh_token"}).encode()
+          try:
+              tok = json.load(urllib.request.urlopen(urllib.request.Request(
+                  "https://oauth2.googleapis.com/token", data=data)))["access_token"]
+              hdr = {"Authorization": "Bearer " + tok}
+              ch = json.load(urllib.request.urlopen(urllib.request.Request(
+                  "https://www.googleapis.com/youtube/v3/channels?part=contentDetails&mine=true",
+                  headers=hdr)))["items"][0]
+              pl = ch["contentDetails"]["relatedPlaylists"]["uploads"]
+              items = json.load(urllib.request.urlopen(urllib.request.Request(
+                  "https://www.googleapis.com/youtube/v3/playlistItems?part=snippet,contentDetails"
+                  f"&playlistId={pl}&maxResults=12", headers=hdr))).get("items", [])
+          except Exception as exc:
+              print(f"MACHINE6 HALT fail-closed: cannot read today's uploads ({type(exc).__name__}: {exc})")
+              open(os.environ["GITHUB_OUTPUT"], "a").write("run=no\n")
+              sys.exit(0)
+          today = datetime.datetime.now(datetime.timezone.utc).date()
+          count, titles = 0, []
+          for it in items:
+              at = (it.get("contentDetails") or {}).get("videoPublishedAt") or ""
+              try:
+                  ts = datetime.datetime.fromisoformat(at.replace("Z", "+00:00"))
+              except ValueError:
+                  print(f"MACHINE6 HALT fail-closed: unreadable publish time {at!r}")
+                  open(os.environ["GITHUB_OUTPUT"], "a").write("run=no\n")
+                  sys.exit(0)
+              if ts.astimezone(datetime.timezone.utc).date() == today:
+                  count += 1
+                  titles.append(((it.get("snippet") or {}).get("title") or "").lower())
+          if count >= CAP:
+              print(f"MACHINE6 HALT daily cap reached: {count} published today (cap {CAP})")
+              open(os.environ["GITHUB_OUTPUT"], "a").write("run=no\n")
+              sys.exit(0)
+          print(f"MACHINE6 CAP OK {count} published today (cap {CAP})")
+          open(os.environ["GITHUB_OUTPUT"], "a").write("run=yes\n")
+          open("out-today-titles.txt", "w").write("\n".join(titles))
+          PY
+
+      - name: Same-product gate (halt green if the next topic's product already went out today)
+        if: steps.contract.outputs.run == 'yes' && steps.cap.outputs.run == 'yes'
+        id: product
+        run: |
+          python3 - <<'PY'
+          import json, os, sys
+          try:
+              topics = json.load(open("content/topics.json", encoding="utf-8"))
+              entries = topics if isinstance(topics, list) else topics.get("topics", [])
+              nxt = next((t for t in entries if str(t.get("status", "pending")) == "pending"), None)
+          except Exception as exc:
+              print(f"MACHINE6 HALT fail-closed: cannot read content/topics.json ({type(exc).__name__})")
+              open(os.environ["GITHUB_OUTPUT"], "a").write("run=no\n")
+              sys.exit(0)
+          if nxt is None:
+              print("MACHINE6 HALT no pending topic (topics exhausted)")
+              open(os.environ["GITHUB_OUTPUT"], "a").write("run=no\n")
+              sys.exit(0)
+          product = str(nxt.get("product") or "").strip().lower()
+          if not product:
+              print("MACHINE6 SAME-PRODUCT n/a: next topic has no product field")
+              open(os.environ["GITHUB_OUTPUT"], "a").write("run=yes\n")
+              sys.exit(0)
+          try:
+              today = open("out-today-titles.txt", encoding="utf-8").read().splitlines()
+          except OSError:
+              today = []
+          if any(product in t for t in today):
+              print(f"MACHINE6 HALT product already published today: {product}")
+              open(os.environ["GITHUB_OUTPUT"], "a").write("run=no\n")
+              sys.exit(0)
+          print(f"MACHINE6 PRODUCT OK {product} not published today")
+          open(os.environ["GITHUB_OUTPUT"], "a").write("run=yes\n")
+          PY
+
+      - name: Fonts + ffmpeg
+        if: steps.product.outputs.run == 'yes'
+        run: for i in 1 2 3; do timeout 240 sh -c 'sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core' && break || sleep 10; done
+
+      - name: Refresh topics (non-fatal)
+        if: steps.product.outputs.run == 'yes'
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 refresh_topics.py
+
+      - name: Make and upload the video
+        if: steps.product.outputs.run == 'yes'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          PRIVACY: ${{ vars.PRIVACY || 'private' }}
+          SCHEDULE_AHEAD: ${{ vars.SCHEDULE_AHEAD || '0' }}
+          SLOT_HOURS_UTC: ${{ vars.SLOT_HOURS_UTC || '7,13,19' }}
+          CHANNEL_NAME: Evidence Check Editorial
+          BUFFER_DAYS: ${{ vars.BUFFER_DAYS || '3' }}
+          PUBLISH_AT_MINUTES: ${{ vars.PUBLISH_AT_MINUTES || '' }}
+        run: python3 make_video.py
+
+      - name: Save rotation state
+        if: steps.product.outputs.run == 'yes'
+        run: |
+          git config user.name "yt-auto-video"
+          git config user.email "bot@users.noreply.github.com"
+          git add content/state.json content/scheduled.json content/used.log content/topics.json || git add content/state.json
+          git commit -m "machine6 state: $(date -u +%F_%H%M)" || echo "no state change"
+          git push || echo "push failed (non-fatal)"
+
+      - name: Backup video to a GitHub release
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [ -f out/video.mp4 ] || { echo "no video, skip backup"; exit 0; }
+          VID=$(python3 -c "import json;print(json.load(open('content/state.json'))['last']['video'].rsplit('/',1)[-1])")
+          [ -n "$VID" ] || exit 0
+          ffmpeg -y -loglevel error -ss 2 -i out/video.mp4 -frames:v 1 out/thumb.jpg || true
+          FILES="out/video.mp4"; [ -f out/thumb.jpg ] && FILES="$FILES out/thumb.jpg"
+          gh release create "v-$VID" $FILES --title "$VID" --notes "Backup of https://youtu.be/$VID" || gh release upload "v-$VID" $FILES --clobber
