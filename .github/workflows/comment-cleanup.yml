@@ -1,0 +1,100 @@
+name: comment-cleanup
+
+# One-off, dispatch-only. Removes this machine's own stale "no affiliate links"
+# comment from a single video and leaves everything else untouched: the video,
+# its description, and the contract comment that carries the approved link.
+# Prints the full comment list before and after so the result is readable.
+on:
+  workflow_dispatch:
+    inputs:
+      video_id:
+        description: Video id to clean
+        required: true
+        default: ncQXKf0xf48
+
+permissions:
+  contents: read
+
+jobs:
+  cleanup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Read, delete the stale comment, read again
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          VIDEO_ID: ${{ inputs.video_id }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, urllib.parse, urllib.request
+
+          STALE = "carries no affiliate links"
+          vid = os.environ["VIDEO_ID"]
+
+          def token():
+              data = urllib.parse.urlencode({
+                  "client_id": os.environ["YT_CLIENT_ID"],
+                  "client_secret": os.environ["YT_CLIENT_SECRET"],
+                  "refresh_token": os.environ["YT_REFRESH_TOKEN"],
+                  "grant_type": "refresh_token"}).encode()
+              return json.load(urllib.request.urlopen(urllib.request.Request(
+                  "https://oauth2.googleapis.com/token", data=data), timeout=120))["access_token"]
+
+          tok = token()
+          hdr = {"Authorization": "Bearer " + tok, "Content-Type": "application/json"}
+
+          def get(url):
+              return json.load(urllib.request.urlopen(urllib.request.Request(url, headers=hdr), timeout=120))
+
+          def listing():
+              url = ("https://www.googleapis.com/youtube/v3/commentThreads?part=snippet&videoId=%s&maxResults=100"
+                     "&textFormat=plainText" % vid)
+              items = get(url).get("items", [])
+              rows = []
+              for it in items:
+                  top = (it.get("snippet") or {}).get("topLevelComment") or {}
+                  sn = top.get("snippet") or {}
+                  rows.append((top.get("id"), sn.get("textOriginal") or sn.get("textDisplay") or ""))
+              return rows
+
+          video = get("https://www.googleapis.com/youtube/v3/videos?part=snippet,status&id=" + vid).get("items", [])
+          if not video:
+              print("CLEANUP HALT video %s not found" % vid)
+              sys.exit(0)
+          sn = video[0].get("snippet") or {}
+          print("VIDEO title: %s" % sn.get("title"))
+          print("VIDEO privacy: %s" % ((video[0].get("status") or {}).get("privacyStatus")))
+          desc = sn.get("description") or ""
+          print("DESCRIPTION carries the stale sentence: %s" % (STALE in desc))
+          print("DESCRIPTION ---")
+          print(desc)
+          print("DESCRIPTION ---")
+
+          before = listing()
+          print("COMMENTS BEFORE: %d" % len(before))
+          for cid, text in before:
+              print("  %s | %s" % (cid, text.splitlines()[0][:110] if text else ""))
+
+          targets = [cid for cid, text in before if STALE in text]
+          for cid in targets:
+              req = urllib.request.Request("https://www.googleapis.com/youtube/v3/comments?id=" + cid,
+                                           method="DELETE", headers=hdr)
+              with urllib.request.urlopen(req, timeout=120) as resp:
+                  print("DELETED %s (http %s)" % (cid, resp.status))
+
+          after = listing()
+          print("COMMENTS AFTER: %d" % len(after))
+          for cid, text in after:
+              print("  %s | %s" % (cid, text.splitlines()[0][:110] if text else ""))
+
+          remaining = [cid for cid, text in after if STALE in text]
+          if remaining:
+              print("CLEANUP FAIL stale comment still present: %s" % remaining)
+              sys.exit(1)
+          if not any("Official website:" in (text or "") for _, text in after):
+              print("CLEANUP FAIL the contract comment with the approved link is gone")
+              sys.exit(1)
+          print("CLEANUP OK stale comment gone, contract comment still present")
+          PY
