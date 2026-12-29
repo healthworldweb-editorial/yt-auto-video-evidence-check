@@ -1,0 +1,32 @@
+{
+ "channel": "Evidence Check Editorial",
+ "channel_id": "UCwDdiO2az28w_tCIp31MiMA",
+ "machine": "machine6",
+ "status": "SIGNED BY RELAY - see signature_evidence",
+ "signed_by": [
+  "free",
+  "lulu"
+ ],
+ "signed_on": "2026-12-29T00:43:00+03:00",
+ "signature_evidence": {
+  "relay_message": "Slack C0CUW7QNJSV thread 1798575992.316089, message ts 1798581427.963999, written by Nour (Mizo's agent) and posted from Moh's account: Free and Lulu signed the publishing contract as decision-2 in the group at 00:43.",
+  "direct_signature": "None recorded. No message from Free's own account and none from Lulu's own account exists in the channel; every message posts from Moh's account and is attributed by the signature under it.",
+  "no_objection": "The trial was announced in C0CUW7QNJSV (top-level 1798582877.499149: first live trial at 02:00 unless Free or Lulu object, then 1798582898.094779: the trial runs now on Moh's instruction). Neither Free nor Lulu objected.",
+  "instruction": "Moh's voice note 2026-12-29 22:21 (chatevent-01MB1Y9J1Y0000000000000000): things that do not need approvals should not wait; decide fast; trial and retest within 15 to 30 minutes.",
+  "honesty_note": "This file records the real basis: a relay from Mizo's agent, Moh's instruction to proceed, and no objection from Free or Lulu. It is not a signature written by Free or Lulu themselves."
+ },
+ "terms": {
+  "1_channel": "Evidence Check Editorial, UCwDdiO2az28w_tCIp31MiMA, owned by Free and Lulu.",
+  "2_runtime": "GitHub Actions in the channel's own repository (yt-auto-video-evidence-check) with its existing token. No new sign-in.",
+  "3_cadence": "At most 4 videos a day, and no product twice in the same day.",
+  "4_content": "Weight-loss product questions for products the HSU channel does not cover; questions from the saved bank, links verbatim from Moh's saved files, and only label-and-terms questions while GlucoTrust has no current quantified label panel.",
+  "5_links": "The approved affiliate link appears in the first comment only, never in the description. Comment order: approved link, showcase, related article when one exists, disclosure last. No approved link means no publish.",
+  "6_quality": "Two quality stages before publishing, plus a check about 15 minutes after publishing (video public, first comment carries the exact link).",
+  "7_ownership": "The channel and the account belong to Free and Lulu; we run the machine only.",
+  "8_publishing": "PRIVACY=public: a real run publishes the video publicly at once, not private and not scheduled.",
+  "9_stop": "Either side can stop the workflow at any time and the stop is immediate.",
+  "10_source_of_terms": "Decision-2 as relayed by Nour in the machine 6 thread (ts 1798581427.963999): ready channel, banks and links verbatim from Moh's files, 4 videos a day alternating with no repeats, first comment = approved link then showcase then related article if any then disclosure last, no link means no publish, two-stage quality before publishing plus a check 15 minutes after."
+ },
+ "recorded_at": "2026-12-30T01:22:00+03:00",
+ "recorded_by": "Instinct, machine 6 task"
+}
