@@ -9,6 +9,7 @@ uploaded without one.
 """
 import json
 import os
+import re
 import pathlib
 import shutil
 import sys
@@ -19,6 +20,7 @@ TOPICS = pathlib.Path("content/topics.json")
 BACKUP = pathlib.Path("content/topics.json.machine6-backup")
 RUN = pathlib.Path("out/machine6-run.json")
 TODAY = pathlib.Path("out-today-titles.txt")
+RECENT = pathlib.Path("out-recent-titles.txt")
 
 # Belt and braces on top of the bank's own fits flag: these shapes ask for a
 # health outcome or an ingredient amount we cannot back without a label panel.
@@ -27,6 +29,10 @@ BANNED = (
     "effective", "efficacy", "results", "cure", "treat", "lower your",
     "blood sugar", "weight loss", "lose weight", "scam", "legit",
 )
+
+
+def _norm(text):
+    return " ".join(re.sub(r"[^a-z0-9]+", " ", str(text).lower()).split())
 
 
 def fits_limit(entry):
@@ -75,6 +81,10 @@ def main():
         today = [t.lower() for t in TODAY.read_text(encoding="utf-8").splitlines() if t.strip()]
     except OSError:
         today = []
+    try:
+        recent = [t for t in RECENT.read_text(encoding="utf-8").splitlines() if t.strip()]
+    except OSError:
+        recent = []
 
     blocked = []
     chosen = None
@@ -91,6 +101,10 @@ def main():
             continue
         if product and any(product.lower() in title for title in today):
             blocked.append("%s: %s already published today" % (entry.get("id"), product))
+            continue
+        question_key = _norm(entry.get("question") or "")[:60]
+        if question_key and any(question_key in _norm(title) for title in recent):
+            blocked.append("%s: question already on the channel (%s)" % (entry.get("id"), question_key[:40]))
             continue
         chosen = dict(entry)
         chosen["_product"] = product
