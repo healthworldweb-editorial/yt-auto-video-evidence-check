@@ -501,20 +501,25 @@ log("UPLOADED https://youtu.be/" + vid, privacy)
 # 7. link comment: every video carries one (owner rule 2026-12-28). The text comes from
 # content/offers.json through comment_links.py, so the link is committed and reviewable;
 # pinning is a browser sweep (the API cannot pin).
-try:
-    import comment_links
-    _ct = comment_links.build(topic.get("id"))
-    if _ct:
-        post("https://www.googleapis.com/youtube/v3/commentThreads?part=snippet",
-             {"snippet": {"videoId": vid, "topLevelComment": {"snippet": {"textOriginal": _ct}}}},
-             {"Authorization": "Bearer " + tok})
-        log("comment posted")
-    else:
-        log("COMMENT MISSING: content/offers.json has no link for this channel")
-except SystemExit as e:
-    log("comment failed (non-fatal):", str(e)[:200])
-except Exception as e:
-    log("comment failed (non-fatal):", str(e)[:200])
+# Machine 6 posts its own contract comment (approved link, showcase, article, disclosure),
+# so it sets MACHINE6_SKIP_LINK_COMMENT=1 and this one is skipped, leaving one comment only.
+if os.environ.get("MACHINE6_SKIP_LINK_COMMENT", "") == "1":
+    log("link comment skipped: machine6 posts the contract comment itself")
+else:
+    try:
+        import comment_links
+        _ct = comment_links.build(topic.get("id"))
+        if _ct:
+            post("https://www.googleapis.com/youtube/v3/commentThreads?part=snippet",
+                 {"snippet": {"videoId": vid, "topLevelComment": {"snippet": {"textOriginal": _ct}}}},
+                 {"Authorization": "Bearer " + tok})
+            log("comment posted")
+        else:
+            log("COMMENT MISSING: content/offers.json has no link for this channel")
+    except SystemExit as e:
+        log("comment failed (non-fatal):", str(e)[:200])
+    except Exception as e:
+        log("comment failed (non-fatal):", str(e)[:200])
 if publish_at:
     sch = load_sched(); sch.append({"vid": vid, "publishAt": publish_at, "name": product["name"], "link": "", "posted": True})
     json.dump(sch, open(SCHED, "w"), ensure_ascii=False, indent=1)
