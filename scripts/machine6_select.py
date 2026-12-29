@@ -1,0 +1,126 @@
+#!/usr/bin/env python3
+"""Machine 6 select step.
+
+Picks the next pending weight-loss question whose product has an exact saved
+approved link, and prepares a one-topic content/topics.json for make_video.py.
+Halts green (exit 0) with a literal MACHINE6 HALT line whenever something it
+cannot back with an approved link is missing, so nothing is generated or
+uploaded without one.
+"""
+import json
+import os
+import pathlib
+import shutil
+import sys
+
+BANK = pathlib.Path("content/machine6-bank.json")
+LINKS = pathlib.Path("content/machine6-links.json")
+TOPICS = pathlib.Path("content/topics.json")
+BACKUP = pathlib.Path("content/topics.json.machine6-backup")
+RUN = pathlib.Path("out/machine6-run.json")
+TODAY = pathlib.Path("out-today-titles.txt")
+
+
+def set_run(value):
+    path = os.environ.get("GITHUB_OUTPUT")
+    if path:
+        with open(path, "a", encoding="utf-8") as fh:
+            fh.write("run=%s\n" % value)
+
+
+def halt(msg):
+    print("MACHINE6 HALT " + msg, flush=True)
+    set_run("no")
+    sys.exit(0)
+
+
+def main():
+    try:
+        bank = json.loads(BANK.read_text(encoding="utf-8"))
+    except Exception as exc:
+        halt("no weight-loss bank: %s unreadable (%s)" % (BANK, type(exc).__name__))
+    pending = [e for e in (bank.get("entries") or []) if str(e.get("status", "pending")) == "pending"]
+    if not pending:
+        halt("weight-loss bank has no pending question")
+
+    try:
+        links = json.loads(LINKS.read_text(encoding="utf-8"))
+    except Exception as exc:
+        halt("no approved-links file: %s unreadable (%s)" % (LINKS, type(exc).__name__))
+    products = links.get("products") or {}
+
+    privacy = os.environ.get("PRIVACY", "").strip().lower()
+    if privacy != "public":
+        halt("PRIVACY is %r, but the contract says the video publishes public at once" % privacy)
+
+    try:
+        today = [t.lower() for t in TODAY.read_text(encoding="utf-8").splitlines() if t.strip()]
+    except OSError:
+        today = []
+
+    blocked = []
+    chosen = None
+    for entry in pending:
+        product = str(entry.get("product") or "").strip()
+        record = products.get(product) or {}
+        link = str(record.get("link") or "").strip()
+        if not link:
+            blocked.append("%s: no approved saved link" % product)
+            continue
+        if product and any(product.lower() in title for title in today):
+            blocked.append("%s: already published today" % product)
+            continue
+        chosen = dict(entry)
+        chosen["_product"] = product
+        chosen["_display"] = str(record.get("display_name") or product)
+        chosen["_link"] = link
+        chosen["_showcase"] = str(record.get("showcase") or links.get("showcase") or "").strip()
+        chosen["_related"] = str(record.get("related_article") or "").strip()
+        chosen["_disclosure"] = str(links.get("disclosure") or "").strip()
+        break
+
+    if chosen is None:
+        halt("nothing publishable: " + "; ".join(sorted(set(blocked))))
+
+    TOPICS.parent.mkdir(parents=True, exist_ok=True)
+    if TOPICS.exists() and not BACKUP.exists():
+        shutil.copyfile(TOPICS, BACKUP)
+    topics = {
+        "channel": "Evidence Check Editorial",
+        "rules": (
+            "One product question video. Calm, plain, honest. No medical claims, no "
+            "ingredient-amount claims, no invented stats, prices or brand claims. No Shorts. "
+            "No links in the description: the approved link goes in the first comment only."
+        ),
+        "topics": [
+            {
+                "id": chosen.get("id"),
+                "title": chosen["question"],
+                "status": "pending",
+                "links": False,
+            }
+        ],
+    }
+    TOPICS.write_text(json.dumps(topics, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+    RUN.parent.mkdir(parents=True, exist_ok=True)
+    run = {
+        "entry_id": chosen.get("id"),
+        "question": chosen["question"],
+        "product": chosen["_display"],
+        "product_key": chosen["_product"],
+        "link": chosen["_link"],
+        "showcase": chosen["_showcase"],
+        "related_article": chosen["_related"],
+        "disclosure": chosen["_disclosure"],
+        "keyword": chosen.get("keyword"),
+        "volume": chosen.get("volume"),
+        "started_at": __import__("datetime").datetime.now(
+            __import__("datetime").timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z"),
+    }
+    RUN.write_text(json.dumps(run, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print("MACHINE6 SELECTED %s %s: %s" % (run["entry_id"], run["product"], run["question"]), flush=True)
+    set_run("yes")
+
+
+main()
