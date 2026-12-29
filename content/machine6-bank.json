@@ -5,14 +5,16 @@
  "entries": [
   {
    "id": "m6-101",
-   "status": "pending",
+   "status": "used",
    "product": "Glucotrust",
    "question": "Where can you see the GlucoTrust price and the package options before you pay?",
    "keyword": "",
    "volume": "",
    "source": "GlucoTrust offer page, https://getglucotrust.co/ (checked 2026-12-30: $69 price line, one/three/six-bottle packages, shipping covered on 3 or 6 bottles, 60-day money-back guarantee stated as no-questions-asked, bonus packages with the 90 or 180-day supply)",
    "fits": true,
-   "fit_reason": "The offer page prints a price and offers one, three and six-bottle packages; the question is where a buyer sees each one before paying."
+   "fit_reason": "The offer page prints a price and offers one, three and six-bottle packages; the question is where a buyer sees each one before paying.",
+   "used_at": "2026-12-29T22:47:00Z",
+   "video": "https://youtu.be/ncQXKf0xf48"
   },
   {
    "id": "m6-102",
