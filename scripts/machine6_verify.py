@@ -14,6 +14,20 @@ import urllib.parse
 import urllib.request
 
 RUN = pathlib.Path("out/machine6-run.json")
+# The contract's comment opens the first line with this exact prefix, then the
+# approved link. The link itself must match byte for byte; only the prefix is
+# allowed in front of it.
+OPENER = "Official website:"
+
+
+def carries_link(body, link):
+    for line in body.splitlines():
+        s = line.strip()
+        if s == link:
+            return True
+        if s.startswith(OPENER) and s[len(OPENER):].strip() == link:
+            return True
+    return False
 BANK = pathlib.Path("content/machine6-bank.json")
 LOG = pathlib.Path("content/machine6-log.jsonl")
 
@@ -59,11 +73,13 @@ def main():
     for item in threads.get("items") or []:
         snippet = ((item.get("snippet") or {}).get("topLevelComment") or {}).get("snippet") or {}
         body = snippet.get("textOriginal") or snippet.get("textDisplay") or ""
-        if link in body:
+        # Byte-exact on the link: a substring match would also pass on a link
+        # that was truncated or wrapped, so one line must carry it exactly.
+        if carries_link(body, link):
             comment_id = ((item.get("snippet") or {}).get("topLevelComment") or {}).get("id")
             break
     if not comment_id:
-        print("MACHINE6 FAIL the comment on %s does not carry the approved link" % video_id, flush=True)
+        print("MACHINE6 FAIL no comment line on %s equals the approved link exactly" % video_id, flush=True)
         sys.exit(1)
 
     now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)

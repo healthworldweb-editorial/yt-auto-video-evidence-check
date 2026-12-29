@@ -20,6 +20,24 @@ BACKUP = pathlib.Path("content/topics.json.machine6-backup")
 RUN = pathlib.Path("out/machine6-run.json")
 TODAY = pathlib.Path("out-today-titles.txt")
 
+# Belt and braces on top of the bank's own fits flag: these shapes ask for a
+# health outcome or an ingredient amount we cannot back without a label panel.
+BANNED = (
+    "side effect", "side-effect", "ingredient", "work for", "does it work",
+    "effective", "efficacy", "results", "cure", "treat", "lower your",
+    "blood sugar", "weight loss", "lose weight", "scam", "legit",
+)
+
+
+def fits_limit(entry):
+    if entry.get("fits") is not True:
+        return False, str(entry.get("fit_reason") or "not marked as fitting the label-and-terms limit")
+    question = str(entry.get("question") or "").lower()
+    for word in BANNED:
+        if word in question:
+            return False, "question asks for a health outcome or an amount (%r)" % word
+    return True, ""
+
 
 def set_run(value):
     path = os.environ.get("GITHUB_OUTPUT")
@@ -64,11 +82,15 @@ def main():
         product = str(entry.get("product") or "").strip()
         record = products.get(product) or {}
         link = str(record.get("link") or "").strip()
+        allowed, why = fits_limit(entry)
+        if not allowed:
+            blocked.append("%s: outside the label-and-terms limit (%s)" % (entry.get("id"), why))
+            continue
         if not link:
-            blocked.append("%s: no approved saved link" % product)
+            blocked.append("%s: no approved saved link for %s" % (entry.get("id"), product))
             continue
         if product and any(product.lower() in title for title in today):
-            blocked.append("%s: already published today" % product)
+            blocked.append("%s: %s already published today" % (entry.get("id"), product))
             continue
         chosen = dict(entry)
         chosen["_product"] = product
@@ -80,7 +102,11 @@ def main():
         break
 
     if chosen is None:
-        halt("nothing publishable: " + "; ".join(sorted(set(blocked))))
+        reasons = sorted(set(blocked))
+        shown = "; ".join(reasons[:8])
+        if len(reasons) > 8:
+            shown += "; ... and %d more" % (len(reasons) - 8)
+        halt("nothing publishable: " + shown)
 
     TOPICS.parent.mkdir(parents=True, exist_ok=True)
     if TOPICS.exists() and not BACKUP.exists():
