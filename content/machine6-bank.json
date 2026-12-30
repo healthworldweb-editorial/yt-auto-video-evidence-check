@@ -819,9 +819,11 @@
    "keyword": "natural glp-1",
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
-   "status": "pending",
+   "status": "used",
    "fits": true,
-   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)",
+   "used_at": "2026-12-30T19:44:30Z",
+   "video": "https://youtu.be/OcjClsJARYI"
   },
   {
    "id": "m6-glp-003",
