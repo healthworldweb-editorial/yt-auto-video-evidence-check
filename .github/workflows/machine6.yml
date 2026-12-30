@@ -3,7 +3,8 @@ name: machine6
 # Reuses this repo's own secrets: GEMINI_API_KEY, PIXABAY_API_KEY,
 # YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN. No new sign-in.
 #
-# workflow_dispatch only: no schedule, so nothing runs by itself.
+# Four scheduled slots a day (13/16/19/22 UTC) plus a half-hour catch-up;
+# a manual dispatch still works and is bounded by the daily cap alone.
 # Gates, in order, each halting green with a literal MACHINE6 HALT line:
 #   1. contract gate  - content/machine6-contract.json must name Free and Lulu
 #                       as signatories.
@@ -22,6 +23,19 @@ name: machine6
 
 on:
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Gates and selection only: no upload, no comment"
+        type: boolean
+        default: false
+  schedule:
+    # Four US-peak slots. Times are UTC: 13:00, 16:00, 19:00, 22:00
+    # = 8am, 11am, 2pm, 5pm Eastern in winter.
+    - cron: "0 13,16,19,22 * * *"
+    # Half-hour catch-up: a missed or halted slot retries until it publishes
+    # or the daily cap stops it. Every gate halts green with a literal
+    # MACHINE6 line, so a caught-up run is a green no-op, not a red run.
+    - cron: "*/30 * * * *"
 
 # One publisher at a time: a second dispatch waits behind the running one
 # instead of both passing the gates and uploading.
@@ -108,6 +122,19 @@ jobs:
               print(f"MACHINE6 HALT daily cap reached: {count} published today (cap {CAP})")
               open(os.environ["GITHUB_OUTPUT"], "a").write("run=no\n")
               sys.exit(0)
+          # Due-slot gate (2026-12-30): the half-hour catch-up must not empty the
+          # day's quota in a burst. Publish only when fewer videos are up today
+          # than slots that have come due (13/16/19/22 UTC). A manual dispatch
+          # keeps the old behaviour and is bounded by the cap alone.
+          event = os.environ.get("GITHUB_EVENT_NAME", "schedule")
+          now = datetime.datetime.now(datetime.timezone.utc)
+          slots = (13, 16, 19, 22)
+          due = CAP if event == "workflow_dispatch" else sum(1 for h in slots if now.hour >= h)
+          if count >= due:
+              print(f"MACHINE6 HALT not due: {count} published today, {due} of {CAP} slots due by {now:%H:%M} UTC (slots 13/16/19/22)")
+              open(os.environ["GITHUB_OUTPUT"], "a").write("run=no\n")
+              sys.exit(0)
+          print(f"MACHINE6 DUE OK {count} published today, {due} slots due by {now:%H:%M} UTC")
           print(f"MACHINE6 CAP OK {count} published today (cap {CAP})")
           open(os.environ["GITHUB_OUTPUT"], "a").write("run=yes\n")
           open("out-today-titles.txt", "w").write("\n".join(titles))
@@ -126,8 +153,13 @@ jobs:
         if: steps.select.outputs.run == 'yes'
         run: for i in 1 2 3; do timeout 240 sh -c 'sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-core' && break || sleep 10; done
 
+      - name: Dry-run notice (gates and selection only)
+        if: steps.select.outputs.run == 'yes' && github.event.inputs.dry_run == 'true'
+        run: |
+          echo "MACHINE6 DRY RUN: contract, cap and select gates passed and a question was chosen; no upload and no comment."
+
       - name: Make and upload the video
-        if: steps.select.outputs.run == 'yes'
+        if: steps.select.outputs.run == 'yes' && github.event.inputs.dry_run != 'true'
         env:
           MACHINE6_SKIP_LINK_COMMENT: '1'
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -145,7 +177,7 @@ jobs:
           python3 make_video.py 2>&1 | tee out/make.log
 
       - name: Resolve the uploaded video id
-        if: steps.select.outputs.run == 'yes'
+        if: steps.select.outputs.run == 'yes' && github.event.inputs.dry_run != 'true'
         id: upload
         run: |
           python3 - <<'PY'
@@ -167,7 +199,7 @@ jobs:
           PY
 
       - name: First comment in the contract order (fatal on failure)
-        if: steps.upload.outputs.uploaded == 'yes'
+        if: steps.upload.outputs.uploaded == 'yes' && github.event.inputs.dry_run != 'true'
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -175,7 +207,7 @@ jobs:
         run: python3 scripts/machine6_comment.py
 
       - name: Post-publish check after 15 minutes
-        if: steps.upload.outputs.uploaded == 'yes'
+        if: steps.upload.outputs.uploaded == 'yes' && github.event.inputs.dry_run != 'true'
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -185,7 +217,7 @@ jobs:
           python3 scripts/machine6_verify.py
 
       - name: Restore the educational topic bank
-        if: always()
+        if: always() && github.event.inputs.dry_run != 'true'
         run: |
           if [ -f content/topics.json.machine6-backup ]; then
             mv content/topics.json.machine6-backup content/topics.json
@@ -193,7 +225,7 @@ jobs:
           fi
 
       - name: Save state (bank, log, video state)
-        if: always()
+        if: always() && github.event.inputs.dry_run != 'true'
         run: |
           git config user.name "yt-auto-video"
           git config user.email "bot@users.noreply.github.com"
@@ -213,12 +245,12 @@ jobs:
           exit 1
 
       - name: Write spec.json for the backup
-        if: always()
+        if: always() && github.event.inputs.dry_run != 'true'
         continue-on-error: true
         run: python3 scripts/machine6_spec.py
 
       - name: Backup video to a GitHub release
-        if: always()
+        if: always() && github.event.inputs.dry_run != 'true'
         continue-on-error: true
         env:
           GH_TOKEN: ${{ github.token }}
@@ -231,3 +263,4 @@ jobs:
           [ -f out/thumb.jpg ] && FILES="$FILES out/thumb.jpg"
           [ -f out/spec.json ] && FILES="$FILES out/spec.json"
           gh release create "v-$VID" $FILES --title "$VID" --notes "Backup of https://youtu.be/$VID" || gh release upload "v-$VID" $FILES --clobber
+
