@@ -61,50 +61,6 @@
    "fit_reason": "outside the contract: GlucoTrust is not one of machine 6's eight products and not in its 480-question bank (Nour 2026-12-30); barred from publishing"
   },
   {
-   "id": "m6-001",
-   "status": "pending",
-   "product": "Confitrol24",
-   "question": "What does the Confitrol24 label describe, and what kind of evidence could support its claims?",
-   "keyword": "confitrol24",
-   "volume": "20",
-   "source": "Semrush-question-bank-through-2026-12-29-v17.csv",
-   "fits": false,
-   "fit_reason": "blocked: Confitrol24 has no saved affiliate link in machine6-links.json, and it is not confirmed as one of machine 6's eight products; nothing may be published on a guessed or empty link"
-  },
-  {
-   "id": "m6-002",
-   "status": "pending",
-   "product": "Total Curve",
-   "question": "What is the difference between the two components of Total Curve?",
-   "keyword": "total curve",
-   "volume": "50",
-   "source": "Semrush-question-bank-through-2026-12-29-v17.csv",
-   "fits": false,
-   "fit_reason": "blocked: Total Curve has no saved affiliate link in machine6-links.json, and it is not confirmed as one of machine 6's eight products; nothing may be published on a guessed or empty link"
-  },
-  {
-   "id": "m6-003",
-   "status": "pending",
-   "product": "Confitrol24",
-   "question": "Does a Confitrol24 review distinguish the exact finished formula from evidence about a blend?",
-   "keyword": "confitrol24 reviews",
-   "volume": "20",
-   "source": "Semrush-question-bank-through-2026-12-29-v17.csv",
-   "fits": false,
-   "fit_reason": "blocked: Confitrol24 has no saved affiliate link in machine6-links.json, and it is not confirmed as one of machine 6's eight products; nothing may be published on a guessed or empty link"
-  },
-  {
-   "id": "m6-004",
-   "status": "pending",
-   "product": "Total Curve",
-   "question": "What sources and outcomes should a Total Curve review verify separately for the cream and capsules?",
-   "keyword": "total curve reviews",
-   "volume": "20",
-   "source": "Semrush-question-bank-through-2026-12-29-v17.csv",
-   "fits": false,
-   "fit_reason": "blocked: Total Curve has no saved affiliate link in machine6-links.json, and it is not confirmed as one of machine 6's eight products; nothing may be published on a guessed or empty link"
-  },
-  {
    "id": "m6-005",
    "status": "excluded",
    "product": "Glucotrust",
