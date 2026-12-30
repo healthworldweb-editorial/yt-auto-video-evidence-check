@@ -19,6 +19,7 @@ LINKS = pathlib.Path("content/machine6-links.json")
 TOPICS = pathlib.Path("content/topics.json")
 BACKUP = pathlib.Path("content/topics.json.machine6-backup")
 RUN = pathlib.Path("out/machine6-run.json")
+HALT = pathlib.Path("out/machine6-halt.txt")
 TODAY = pathlib.Path("out-today-titles.txt")
 RECENT = pathlib.Path("out-recent-titles.txt")
 
@@ -102,7 +103,13 @@ def set_run(value):
 
 
 def halt(msg):
-    print("MACHINE6 HALT " + msg, flush=True)
+    line = "MACHINE6 HALT " + msg
+    print(line, flush=True)
+    try:
+        HALT.parent.mkdir(parents=True, exist_ok=True)
+        HALT.write_text(line + "\n", encoding="utf-8")
+    except OSError:
+        pass
     set_run("no")
     sys.exit(0)
 
