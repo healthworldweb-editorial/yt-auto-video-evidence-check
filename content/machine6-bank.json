@@ -1,7 +1,7 @@
 {
  "channel": "UCwDdiO2az28w_tCIp31MiMA",
  "machine": "machine6-evidence-check",
- "note": "Installed from Claude's machine 6 bank of 2026-12-29 (480 rows, 60 per product, sha256 2822bbb4…8e86ba0). Machine 6 publishes only its own eight products. fits=true only where an approved saved link is held today: Keyslim Drops and The Smoothie Diet. The other six stay pending until their exact saved links arrive. GlucoTrust, Confitrol24 and Total Curve remain disabled as outside the contract.",
+ "note": "Installed from Claude's machine 6 bank of 2026-12-29 (480 rows, 60 per product, sha256 2822bbb4…8e86ba0). Machine 6 publishes only its own eight products. fits=true only where an approved saved link is held today: Keyslim Drops and The Smoothie Diet. The other six stay pending until their exact saved links arrive. GlucoTrust, Confitrol24 and Total Curve remain disabled as outside the contract. | 2026-12-30 03:10: all eight products now have a saved link, so all eight sets of rows are fits=true. GlucoTrust, Confitrol24 and Total Curve stay disabled.",
  "entries": [
   {
    "id": "m6-101",
@@ -849,8 +849,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-002",
@@ -860,8 +860,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-003",
@@ -871,8 +871,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-004",
@@ -882,8 +882,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-005",
@@ -893,8 +893,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-006",
@@ -904,8 +904,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-007",
@@ -915,8 +915,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-008",
@@ -926,8 +926,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-009",
@@ -937,8 +937,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-010",
@@ -948,8 +948,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-011",
@@ -959,8 +959,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-012",
@@ -970,8 +970,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-013",
@@ -981,8 +981,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-014",
@@ -992,8 +992,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-015",
@@ -1003,8 +1003,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-016",
@@ -1014,8 +1014,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-017",
@@ -1025,8 +1025,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-018",
@@ -1036,8 +1036,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-019",
@@ -1047,8 +1047,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-020",
@@ -1058,8 +1058,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-021",
@@ -1069,8 +1069,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-022",
@@ -1080,8 +1080,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-023",
@@ -1091,8 +1091,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-024",
@@ -1102,8 +1102,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-025",
@@ -1113,8 +1113,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-026",
@@ -1124,8 +1124,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-027",
@@ -1135,8 +1135,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-028",
@@ -1146,8 +1146,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-029",
@@ -1157,8 +1157,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-030",
@@ -1168,8 +1168,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-031",
@@ -1179,8 +1179,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-032",
@@ -1190,8 +1190,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-033",
@@ -1201,8 +1201,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-034",
@@ -1212,8 +1212,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-035",
@@ -1223,8 +1223,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-036",
@@ -1234,8 +1234,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-037",
@@ -1245,8 +1245,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-038",
@@ -1256,8 +1256,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-039",
@@ -1267,8 +1267,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-040",
@@ -1278,8 +1278,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-041",
@@ -1289,8 +1289,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-042",
@@ -1300,8 +1300,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-043",
@@ -1311,8 +1311,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-044",
@@ -1322,8 +1322,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-045",
@@ -1333,8 +1333,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-046",
@@ -1344,8 +1344,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-047",
@@ -1355,8 +1355,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-048",
@@ -1366,8 +1366,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-049",
@@ -1377,8 +1377,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-050",
@@ -1388,8 +1388,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-051",
@@ -1399,8 +1399,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-052",
@@ -1410,8 +1410,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-053",
@@ -1421,8 +1421,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-054",
@@ -1432,8 +1432,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-055",
@@ -1443,8 +1443,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-056",
@@ -1454,8 +1454,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-057",
@@ -1465,8 +1465,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-058",
@@ -1476,8 +1476,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-059",
@@ -1487,8 +1487,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-glp-060",
@@ -1498,8 +1498,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for GLP-1 Plus yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-smd-001",
@@ -2169,8 +2169,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-002",
@@ -2180,8 +2180,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-003",
@@ -2191,8 +2191,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-004",
@@ -2202,8 +2202,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-005",
@@ -2213,8 +2213,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-006",
@@ -2224,8 +2224,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-007",
@@ -2235,8 +2235,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-008",
@@ -2246,8 +2246,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-009",
@@ -2257,8 +2257,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-010",
@@ -2268,8 +2268,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-011",
@@ -2279,8 +2279,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-012",
@@ -2290,8 +2290,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-013",
@@ -2301,8 +2301,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-014",
@@ -2312,8 +2312,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-015",
@@ -2323,8 +2323,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-016",
@@ -2334,8 +2334,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-017",
@@ -2345,8 +2345,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-018",
@@ -2356,8 +2356,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-019",
@@ -2367,8 +2367,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-020",
@@ -2378,8 +2378,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-021",
@@ -2389,8 +2389,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-022",
@@ -2400,8 +2400,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-023",
@@ -2411,8 +2411,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-024",
@@ -2422,8 +2422,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-025",
@@ -2433,8 +2433,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-026",
@@ -2444,8 +2444,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-027",
@@ -2455,8 +2455,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-028",
@@ -2466,8 +2466,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-029",
@@ -2477,8 +2477,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-030",
@@ -2488,8 +2488,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-031",
@@ -2499,8 +2499,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-032",
@@ -2510,8 +2510,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-033",
@@ -2521,8 +2521,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-034",
@@ -2532,8 +2532,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-035",
@@ -2543,8 +2543,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-036",
@@ -2554,8 +2554,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-037",
@@ -2565,8 +2565,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-038",
@@ -2576,8 +2576,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-039",
@@ -2587,8 +2587,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-040",
@@ -2598,8 +2598,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-041",
@@ -2609,8 +2609,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-042",
@@ -2620,8 +2620,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-043",
@@ -2631,8 +2631,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-044",
@@ -2642,8 +2642,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-045",
@@ -2653,8 +2653,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-046",
@@ -2664,8 +2664,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-047",
@@ -2675,8 +2675,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-048",
@@ -2686,8 +2686,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-049",
@@ -2697,8 +2697,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-050",
@@ -2708,8 +2708,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-051",
@@ -2719,8 +2719,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-052",
@@ -2730,8 +2730,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-053",
@@ -2741,8 +2741,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-054",
@@ -2752,8 +2752,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-055",
@@ -2763,8 +2763,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-056",
@@ -2774,8 +2774,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-057",
@@ -2785,8 +2785,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-058",
@@ -2796,8 +2796,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-059",
@@ -2807,8 +2807,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-ukm-060",
@@ -2818,8 +2818,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for The Ultimate Keto Meal Plan yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-001",
@@ -2829,8 +2829,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-002",
@@ -2840,8 +2840,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-003",
@@ -2851,8 +2851,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-004",
@@ -2862,8 +2862,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-005",
@@ -2873,8 +2873,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-006",
@@ -2884,8 +2884,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-007",
@@ -2895,8 +2895,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-008",
@@ -2906,8 +2906,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-009",
@@ -2917,8 +2917,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-010",
@@ -2928,8 +2928,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-011",
@@ -2939,8 +2939,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-012",
@@ -2950,8 +2950,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-013",
@@ -2961,8 +2961,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-014",
@@ -2972,8 +2972,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-015",
@@ -2983,8 +2983,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-016",
@@ -2994,8 +2994,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-017",
@@ -3005,8 +3005,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-018",
@@ -3016,8 +3016,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-019",
@@ -3027,8 +3027,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-020",
@@ -3038,8 +3038,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-021",
@@ -3049,8 +3049,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-022",
@@ -3060,8 +3060,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-023",
@@ -3071,8 +3071,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-024",
@@ -3082,8 +3082,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-025",
@@ -3093,8 +3093,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-026",
@@ -3104,8 +3104,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-027",
@@ -3115,8 +3115,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-028",
@@ -3126,8 +3126,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-029",
@@ -3137,8 +3137,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-030",
@@ -3148,8 +3148,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-031",
@@ -3159,8 +3159,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-032",
@@ -3170,8 +3170,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-033",
@@ -3181,8 +3181,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-034",
@@ -3192,8 +3192,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-035",
@@ -3203,8 +3203,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-036",
@@ -3214,8 +3214,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-037",
@@ -3225,8 +3225,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-038",
@@ -3236,8 +3236,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-039",
@@ -3247,8 +3247,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-040",
@@ -3258,8 +3258,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-041",
@@ -3269,8 +3269,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-042",
@@ -3280,8 +3280,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-043",
@@ -3291,8 +3291,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-044",
@@ -3302,8 +3302,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-045",
@@ -3313,8 +3313,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-046",
@@ -3324,8 +3324,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-047",
@@ -3335,8 +3335,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-048",
@@ -3346,8 +3346,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-049",
@@ -3357,8 +3357,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-050",
@@ -3368,8 +3368,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-051",
@@ -3379,8 +3379,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-052",
@@ -3390,8 +3390,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-053",
@@ -3401,8 +3401,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-054",
@@ -3412,8 +3412,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-055",
@@ -3423,8 +3423,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-056",
@@ -3434,8 +3434,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-057",
@@ -3445,8 +3445,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-058",
@@ -3456,8 +3456,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-059",
@@ -3467,8 +3467,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-kd-060",
@@ -3478,8 +3478,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Keto Desserts yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-001",
@@ -3489,8 +3489,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-002",
@@ -3500,8 +3500,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-003",
@@ -3511,8 +3511,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-004",
@@ -3522,8 +3522,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-005",
@@ -3533,8 +3533,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-006",
@@ -3544,8 +3544,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-007",
@@ -3555,8 +3555,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-008",
@@ -3566,8 +3566,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-009",
@@ -3577,8 +3577,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-010",
@@ -3588,8 +3588,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-011",
@@ -3599,8 +3599,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-012",
@@ -3610,8 +3610,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-013",
@@ -3621,8 +3621,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-014",
@@ -3632,8 +3632,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-015",
@@ -3643,8 +3643,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-016",
@@ -3654,8 +3654,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-017",
@@ -3665,8 +3665,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-018",
@@ -3676,8 +3676,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-019",
@@ -3687,8 +3687,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-020",
@@ -3698,8 +3698,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-021",
@@ -3709,8 +3709,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-022",
@@ -3720,8 +3720,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-023",
@@ -3731,8 +3731,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-024",
@@ -3742,8 +3742,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-025",
@@ -3753,8 +3753,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-026",
@@ -3764,8 +3764,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-027",
@@ -3775,8 +3775,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-028",
@@ -3786,8 +3786,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-029",
@@ -3797,8 +3797,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-030",
@@ -3808,8 +3808,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-031",
@@ -3819,8 +3819,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-032",
@@ -3830,8 +3830,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-033",
@@ -3841,8 +3841,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-034",
@@ -3852,8 +3852,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-035",
@@ -3863,8 +3863,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-036",
@@ -3874,8 +3874,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-037",
@@ -3885,8 +3885,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-038",
@@ -3896,8 +3896,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-039",
@@ -3907,8 +3907,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-040",
@@ -3918,8 +3918,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-041",
@@ -3929,8 +3929,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-042",
@@ -3940,8 +3940,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-043",
@@ -3951,8 +3951,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-044",
@@ -3962,8 +3962,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-045",
@@ -3973,8 +3973,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-046",
@@ -3984,8 +3984,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-047",
@@ -3995,8 +3995,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-048",
@@ -4006,8 +4006,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-049",
@@ -4017,8 +4017,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-050",
@@ -4028,8 +4028,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-051",
@@ -4039,8 +4039,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-052",
@@ -4050,8 +4050,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-053",
@@ -4061,8 +4061,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-054",
@@ -4072,8 +4072,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-055",
@@ -4083,8 +4083,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-056",
@@ -4094,8 +4094,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-057",
@@ -4105,8 +4105,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-058",
@@ -4116,8 +4116,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-059",
@@ -4127,8 +4127,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-fkc-060",
@@ -4138,8 +4138,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Forbidden Keto Code 2.0 yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-001",
@@ -4149,8 +4149,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-002",
@@ -4160,8 +4160,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-003",
@@ -4171,8 +4171,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-004",
@@ -4182,8 +4182,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-005",
@@ -4193,8 +4193,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-006",
@@ -4204,8 +4204,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-007",
@@ -4215,8 +4215,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-008",
@@ -4226,8 +4226,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-009",
@@ -4237,8 +4237,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-010",
@@ -4248,8 +4248,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-011",
@@ -4259,8 +4259,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-012",
@@ -4270,8 +4270,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-013",
@@ -4281,8 +4281,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-014",
@@ -4292,8 +4292,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-015",
@@ -4303,8 +4303,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-016",
@@ -4314,8 +4314,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-017",
@@ -4325,8 +4325,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-018",
@@ -4336,8 +4336,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-019",
@@ -4347,8 +4347,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-020",
@@ -4358,8 +4358,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-021",
@@ -4369,8 +4369,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-022",
@@ -4380,8 +4380,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-023",
@@ -4391,8 +4391,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-024",
@@ -4402,8 +4402,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-025",
@@ -4413,8 +4413,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-026",
@@ -4424,8 +4424,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-027",
@@ -4435,8 +4435,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-028",
@@ -4446,8 +4446,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-029",
@@ -4457,8 +4457,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-030",
@@ -4468,8 +4468,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-031",
@@ -4479,8 +4479,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-032",
@@ -4490,8 +4490,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-033",
@@ -4501,8 +4501,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-034",
@@ -4512,8 +4512,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-035",
@@ -4523,8 +4523,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-036",
@@ -4534,8 +4534,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-037",
@@ -4545,8 +4545,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-038",
@@ -4556,8 +4556,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-039",
@@ -4567,8 +4567,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-040",
@@ -4578,8 +4578,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-041",
@@ -4589,8 +4589,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-042",
@@ -4600,8 +4600,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-043",
@@ -4611,8 +4611,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-044",
@@ -4622,8 +4622,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-045",
@@ -4633,8 +4633,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-046",
@@ -4644,8 +4644,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-047",
@@ -4655,8 +4655,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-048",
@@ -4666,8 +4666,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-049",
@@ -4677,8 +4677,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-050",
@@ -4688,8 +4688,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-051",
@@ -4699,8 +4699,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-052",
@@ -4710,8 +4710,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-053",
@@ -4721,8 +4721,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-054",
@@ -4732,8 +4732,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-055",
@@ -4743,8 +4743,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-056",
@@ -4754,8 +4754,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-057",
@@ -4765,8 +4765,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-058",
@@ -4776,8 +4776,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-059",
@@ -4787,8 +4787,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-77r-060",
@@ -4798,8 +4798,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for 77 Quick & Easy Keto Recipes yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-001",
@@ -4809,8 +4809,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-002",
@@ -4820,8 +4820,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-003",
@@ -4831,8 +4831,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-004",
@@ -4842,8 +4842,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-005",
@@ -4853,8 +4853,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-006",
@@ -4864,8 +4864,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-007",
@@ -4875,8 +4875,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-008",
@@ -4886,8 +4886,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-009",
@@ -4897,8 +4897,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-010",
@@ -4908,8 +4908,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-011",
@@ -4919,8 +4919,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-012",
@@ -4930,8 +4930,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-013",
@@ -4941,8 +4941,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-014",
@@ -4952,8 +4952,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-015",
@@ -4963,8 +4963,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-016",
@@ -4974,8 +4974,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-017",
@@ -4985,8 +4985,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-018",
@@ -4996,8 +4996,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-019",
@@ -5007,8 +5007,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-020",
@@ -5018,8 +5018,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-021",
@@ -5029,8 +5029,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-022",
@@ -5040,8 +5040,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-023",
@@ -5051,8 +5051,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-024",
@@ -5062,8 +5062,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-025",
@@ -5073,8 +5073,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-026",
@@ -5084,8 +5084,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-027",
@@ -5095,8 +5095,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-028",
@@ -5106,8 +5106,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-029",
@@ -5117,8 +5117,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-030",
@@ -5128,8 +5128,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-031",
@@ -5139,8 +5139,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-032",
@@ -5150,8 +5150,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-033",
@@ -5161,8 +5161,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-034",
@@ -5172,8 +5172,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-035",
@@ -5183,8 +5183,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-036",
@@ -5194,8 +5194,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-037",
@@ -5205,8 +5205,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-038",
@@ -5216,8 +5216,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-039",
@@ -5227,8 +5227,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-040",
@@ -5238,8 +5238,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-041",
@@ -5249,8 +5249,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-042",
@@ -5260,8 +5260,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-043",
@@ -5271,8 +5271,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-044",
@@ -5282,8 +5282,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-045",
@@ -5293,8 +5293,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-046",
@@ -5304,8 +5304,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-047",
@@ -5315,8 +5315,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-048",
@@ -5326,8 +5326,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-049",
@@ -5337,8 +5337,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-050",
@@ -5348,8 +5348,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-051",
@@ -5359,8 +5359,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-052",
@@ -5370,8 +5370,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-053",
@@ -5381,8 +5381,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-054",
@@ -5392,8 +5392,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-055",
@@ -5403,8 +5403,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-056",
@@ -5414,8 +5414,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-057",
@@ -5425,8 +5425,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-058",
@@ -5436,8 +5436,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-059",
@@ -5447,8 +5447,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   },
   {
    "id": "m6-mnv-060",
@@ -5458,8 +5458,8 @@
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=youtube_suggest",
    "status": "pending",
-   "fits": false,
-   "fit_reason": "no approved saved link for Menovelle yet (Digistore24 promo links requested); nothing publishes on an empty link"
+   "fits": true,
+   "fit_reason": "approved saved link held (copied byte-exact from jemy2050's promo card 2026-12-30)"
   }
  ]
 }
