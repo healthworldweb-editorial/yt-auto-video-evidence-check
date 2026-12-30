@@ -36,13 +36,18 @@ on:
     # Four US-peak slots. Times are UTC: 13:00, 16:00, 19:00, 22:00
     # = 8am, 11am, 2pm, 5pm Eastern in winter.
     - cron: "0 13,16,19,22 * * *"
-    # Half-hour catch-up on :15 and :45: a missed or halted slot retries until it
-    # publishes or the daily cap stops it. The minutes are offset from the slot
-    # crons above so two fires an hour never compete for the same minute, which
-    # is what kept collapsing */30 into roughly one run an hour.
-    # Every gate halts green with a literal MACHINE6 line, so a caught-up run is
-    # a green no-op, not a red run.
-    - cron: "15,45 * * * *"
+    # Catch-up every ten minutes inside the two hours after each slot: minutes
+    # 7-57 of hours 13-14, 16-17, 19-20 and 22-23 UTC, eleven chances per slot
+    # instead of two an hour. GitHub delivers scheduled fires late and drops
+    # some, and a slot only needs one of these to land after it comes due.
+    # The 7-minute offset keeps every fire off the slot minute itself.
+    # Overlapping fires are safe: the workflow serialises on the machine6
+    # concurrency group (cancel-in-progress false, so a newer fire replaces a
+    # pending one rather than running beside it), and each run re-reads today
+    # from YouTube: the cap gate halts once count >= due and the select gate
+    # skips a product already published today, so a second run cannot publish
+    # a duplicate. Every gate still halts green with a literal MACHINE6 line.
+    - cron: "7-59/10 13-14,16-17,19-20,22-23 * * *"
 
 # One publisher at a time: a second dispatch waits behind the running one
 # instead of both passing the gates and uploading.
