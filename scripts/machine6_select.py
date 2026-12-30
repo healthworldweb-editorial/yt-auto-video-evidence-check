@@ -31,6 +31,55 @@ BANNED = (
 )
 
 
+# The machine 6 bank rows are search keywords ("lose belly fat", "best keto
+# desserts"), and the question becomes the published title. A bare keyword is
+# not a title, and one fixed template for every row reads like a machine. Each
+# frame below keeps the row's own subject and adds the honest angle the video
+# actually takes: the label and the written terms, never a health promise.
+FRAMES = (
+    ("how to ", "How to %s: what the label and the terms must show"),
+    ("how do ", "How do %s: what the label and the terms must show"),
+    ("why ", "Why %s: the label and the written terms first"),
+    ("best ", "Best %s? Judge the label and the terms, not the headline"),
+    ("is ", "%s: what the label and the terms actually show"),
+)
+
+
+def _title_case(text):
+    return " ".join(w if w.isupper() else w[:1].upper() + w[1:] for w in text.split())
+
+
+def editorial_title(question):
+    """A plain buyer question that names what the video answers."""
+    text = " ".join(str(question or "").split())
+    if not text:
+        return text
+    low = text.lower()
+    if text.endswith("?"):
+        return text[:100]
+    if low.startswith("what "):
+        return ("%s: what the label and the terms actually show" % _title_case(text))[:100]
+    for lead, frame in FRAMES:
+        if low.startswith(lead):
+            rest = text[len(lead):].strip()
+            if rest:
+                return (frame % rest)[:100]
+    if " vs " in low or " versus " in low:
+        parts = re.split(r"\s+(?:vs\.?|versus)\s+", text, maxsplit=1, flags=re.I)
+        if len(parts) == 2:
+            return ("%s vs %s: which one the label and the terms support"
+                    % (_title_case(parts[0].strip()), _title_case(parts[1].strip())))[:100]
+    if "price" in low or "cost" in low or "cheap" in low:
+        return ("What %s includes before you pay" % text)[:100]
+    if "recipe" in low or "recipes" in low:
+        return ("%s: what the ingredient list and the written terms must show"
+                % _title_case(text))[:100]
+    if "meal plan" in low or "diet" in low:
+        return ("%s: what to check in the plan before you buy" % _title_case(text))[:100]
+    return ("%s: what the label and the terms must show before you pay"
+            % _title_case(text))[:100]
+
+
 def _norm(text):
     return " ".join(re.sub(r"[^a-z0-9]+", " ", str(text).lower()).split())
 
@@ -135,7 +184,7 @@ def main():
         "topics": [
             {
                 "id": chosen.get("id"),
-                "title": chosen["question"],
+                "title": editorial_title(chosen["question"]),
                 "status": "pending",
                 "links": False,
             }
@@ -164,3 +213,4 @@ def main():
 
 
 main()
+
