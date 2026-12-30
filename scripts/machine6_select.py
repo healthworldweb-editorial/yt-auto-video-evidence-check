@@ -7,6 +7,7 @@ Halts green (exit 0) with a literal MACHINE6 HALT line whenever something it
 cannot back with an approved link is missing, so nothing is generated or
 uploaded without one.
 """
+import datetime
 import json
 import os
 import re
@@ -21,6 +22,7 @@ BACKUP = pathlib.Path("content/topics.json.machine6-backup")
 RUN = pathlib.Path("out/machine6-run.json")
 HALT = pathlib.Path("out/machine6-halt.txt")
 TODAY = pathlib.Path("out-today-titles.txt")
+LOG = pathlib.Path("content/machine6-log.jsonl")
 RECENT = pathlib.Path("out-recent-titles.txt")
 
 # Belt and braces on top of the bank's own fits flag: these shapes ask for a
@@ -95,6 +97,39 @@ def fits_limit(entry):
     return True, ""
 
 
+def published_today_products(now=None):
+    """Product keys already published today (UTC), from the committed log.
+
+    Titles are editorial and never contain the product name, so matching a
+    product against today's titles can never enforce one product per day -
+    that is how Keyslim Drops published twice on 2026-12-30 (00:32:44Z and
+    16:49:13Z). The publish log records the product of every upload, so the
+    rule reads that instead.
+    """
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    day = now.astimezone(datetime.timezone.utc).date().isoformat()
+    out = set()
+    try:
+        lines = LOG.read_text(encoding="utf-8").splitlines()
+    except OSError:
+        return out
+    for line in lines:
+        line = line.strip()
+        if not line:
+            continue
+        try:
+            rec = json.loads(line)
+        except ValueError:
+            continue
+        if str(rec.get("at") or "")[:10] != day:
+            continue
+        for key in ("product", "product_key"):
+            value = str(rec.get(key) or "").strip().lower()
+            if value:
+                out.add(value)
+    return out
+
+
 def set_run(value):
     path = os.environ.get("GITHUB_OUTPUT")
     if path:
@@ -142,6 +177,7 @@ def main():
     except OSError:
         recent = []
 
+    today_products = published_today_products()
     blocked = []
     chosen = None
     for entry in pending:
@@ -155,8 +191,11 @@ def main():
         if not link:
             blocked.append("%s: no approved saved link for %s" % (entry.get("id"), product))
             continue
+        if product and product.strip().lower() in today_products:
+            blocked.append("%s: %s already published today (publish log)" % (entry.get("id"), product))
+            continue
         if product and any(product.lower() in title for title in today):
-            blocked.append("%s: %s already published today" % (entry.get("id"), product))
+            blocked.append("%s: %s named in a title published today" % (entry.get("id"), product))
             continue
         question_key = _norm(entry.get("question") or "")[:60]
         if question_key and any(question_key in _norm(title) for title in recent):
