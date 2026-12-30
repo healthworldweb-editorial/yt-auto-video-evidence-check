@@ -129,15 +129,30 @@ jobs:
           # day's quota in a burst. Publish only when fewer videos are up today
           # than slots that have come due (13/16/19/22 UTC). A manual dispatch
           # keeps the old behaviour and is bounded by the cap alone.
+          # Name the rows that already filled today's slots, so a green run that
+          # publishes nothing says which gate stopped it and which rows are up.
+          rows_today = []
+          try:
+              with open("content/machine6-log.jsonl", encoding="utf-8") as fh:
+                  for line in fh:
+                      line = line.strip()
+                      if not line:
+                          continue
+                      rec = json.loads(line)
+                      if str(rec.get("at") or "")[:10] == today.isoformat():
+                          rows_today.append("%s:%s" % (rec.get("entry_id") or "?", rec.get("product") or "?"))
+          except Exception:
+              rows_today = []
+          rows_shown = ", ".join(rows_today) if rows_today else "none recorded"
           event = os.environ.get("GITHUB_EVENT_NAME", "schedule")
           now = datetime.datetime.now(datetime.timezone.utc)
           slots = (13, 16, 19, 22)
           due = CAP if event == "workflow_dispatch" else sum(1 for h in slots if now.hour >= h)
           if count >= due:
-              print(f"MACHINE6 HALT not due: {count} published today, {due} of {CAP} slots due by {now:%H:%M} UTC (slots 13/16/19/22)")
+              print(f"MACHINE6 HALT not due: {count} published today, {due} of {CAP} slots due by {now:%H:%M} UTC (slots 13/16/19/22; rows {rows_shown})")
               open(os.environ["GITHUB_OUTPUT"], "a").write("run=no\n")
               sys.exit(0)
-          print(f"MACHINE6 DUE OK {count} published today, {due} slots due by {now:%H:%M} UTC")
+          print(f"MACHINE6 DUE OK {count} published today, {due} slots due by {now:%H:%M} UTC (rows {rows_shown})")
           print(f"MACHINE6 CAP OK {count} published today (cap {CAP})")
           open(os.environ["GITHUB_OUTPUT"], "a").write("run=yes\n")
           open("out-today-titles.txt", "w").write("\n".join(titles))
