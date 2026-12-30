@@ -28,6 +28,10 @@ on:
         description: "Gates and selection only: no upload, no comment"
         type: boolean
         default: false
+      catchup:
+        description: "Catch-up run: keep normal slot gating (a plain dispatch sets due = cap)"
+        type: boolean
+        default: false
   schedule:
     # Four US-peak slots. Times are UTC: 13:00, 16:00, 19:00, 22:00
     # = 8am, 11am, 2pm, 5pm Eastern in winter.
@@ -84,6 +88,7 @@ jobs:
         if: steps.contract.outputs.run == 'yes'
         id: cap
         env:
+          MACHINE6_CATCHUP: ${{ github.event.inputs.catchup }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
@@ -151,7 +156,8 @@ jobs:
           event = os.environ.get("GITHUB_EVENT_NAME", "schedule")
           now = datetime.datetime.now(datetime.timezone.utc)
           slots = (13, 16, 19, 22)
-          due = CAP if event == "workflow_dispatch" else sum(1 for h in slots if now.hour >= h)
+          catchup = os.environ.get("MACHINE6_CATCHUP", "").strip().lower() == "true"
+          due = CAP if (event == "workflow_dispatch" and not catchup) else sum(1 for h in slots if now.hour >= h)
           if count >= due:
               halt(f"not due: {count} published today, {due} of {CAP} slots due by {now:%H:%M} UTC (slots 13/16/19/22; rows {rows_shown})")
           print(f"MACHINE6 DUE OK {count} published today, {due} slots due by {now:%H:%M} UTC (rows {rows_shown})")
