@@ -1,5 +1,5 @@
 {
- "note": "Approved links for machine 6, byte-exact from Moh's saved files. A product may only be published when its 'link' here is a real saved affiliate link. Nothing here is guessed: an empty link halts the run.",
+ "note": "Approved links for machine 6, byte-exact from Moh's saved files. A product may only be published when its 'link' here is a real saved affiliate link. Nothing here is guessed: an empty link halts the run. | 2026-12-30: keys now match machine 6's own eight product names exactly, because the selector looks a product up by its exact string. Keyslim Drops and The Smoothie Diet carry saved byte-exact links; the other six stay empty until their saved links arrive.",
  "showcase": "https://muse.ai/s/sellhealth-affiliate-showcase-xig709xapxbixxk/PO6Dw__kgWjb0hZSogJWhROPKvPN5SdKG7OeNZlQf5A",
  "disclosure": "This is an affiliate link: we earn a commission if you buy through it, at no extra cost to you. Not medical advice.",
  "products": {
@@ -37,6 +37,48 @@
    "display_name": "Total Curve",
    "link": "",
    "source": "No saved affiliate link in any of Moh's files.",
+   "related_article": ""
+  },
+  "GLP-1 Plus": {
+   "display_name": "GLP-1 Plus",
+   "link": "",
+   "source": "No saved affiliate link yet (Digistore24 promo links requested 2026-12-30).",
+   "related_article": ""
+  },
+  "The Smoothie Diet": {
+   "display_name": "The Smoothie Diet",
+   "link": "https://official.smoothiediet.com/#aff=jemy2050",
+   "source": "Digistore24 owner's saved ledger, byte-exact",
+   "related_article": ""
+  },
+  "The Ultimate Keto Meal Plan": {
+   "display_name": "The Ultimate Keto Meal Plan",
+   "link": "",
+   "source": "No saved affiliate link yet (Digistore24 promo links requested 2026-12-30).",
+   "related_article": ""
+  },
+  "Keto Desserts": {
+   "display_name": "Keto Desserts",
+   "link": "",
+   "source": "No saved affiliate link yet (Digistore24 promo links requested 2026-12-30).",
+   "related_article": ""
+  },
+  "Forbidden Keto Code 2.0": {
+   "display_name": "Forbidden Keto Code 2.0",
+   "link": "",
+   "source": "No saved affiliate link yet (Digistore24 promo links requested 2026-12-30).",
+   "related_article": ""
+  },
+  "77 Quick & Easy Keto Recipes": {
+   "display_name": "77 Quick & Easy Keto Recipes",
+   "link": "",
+   "source": "No saved affiliate link yet (Digistore24 promo links requested 2026-12-30).",
+   "related_article": ""
+  },
+  "Menovelle": {
+   "display_name": "Menovelle",
+   "link": "",
+   "source": "No saved affiliate link yet (Digistore24 promo links requested 2026-12-30).",
    "related_article": ""
   }
  }
