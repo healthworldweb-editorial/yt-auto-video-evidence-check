@@ -32,10 +32,13 @@ on:
     # Four US-peak slots. Times are UTC: 13:00, 16:00, 19:00, 22:00
     # = 8am, 11am, 2pm, 5pm Eastern in winter.
     - cron: "0 13,16,19,22 * * *"
-    # Half-hour catch-up: a missed or halted slot retries until it publishes
-    # or the daily cap stops it. Every gate halts green with a literal
-    # MACHINE6 line, so a caught-up run is a green no-op, not a red run.
-    - cron: "*/30 * * * *"
+    # Half-hour catch-up on :15 and :45: a missed or halted slot retries until it
+    # publishes or the daily cap stops it. The minutes are offset from the slot
+    # crons above so two fires an hour never compete for the same minute, which
+    # is what kept collapsing */30 into roughly one run an hour.
+    # Every gate halts green with a literal MACHINE6 line, so a caught-up run is
+    # a green no-op, not a red run.
+    - cron: "15,45 * * * *"
 
 # One publisher at a time: a second dispatch waits behind the running one
 # instead of both passing the gates and uploading.
