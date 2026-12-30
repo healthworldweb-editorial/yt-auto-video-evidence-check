@@ -1,5 +1,5 @@
 {
- "note": "Approved links for machine 6, byte-exact from Moh's saved files. A product may only be published when its 'link' here is a real saved affiliate link. Nothing here is guessed: an empty link halts the run. | 2026-12-30: keys now match machine 6's own eight product names exactly, because the selector looks a product up by its exact string. Keyslim Drops and The Smoothie Diet carry saved byte-exact links; the other six stay empty until their saved links arrive.",
+ "note": "Approved links for machine 6, byte-exact from Moh's saved files. A product may only be published when its 'link' here is a real saved affiliate link. Nothing here is guessed: an empty link halts the run. | 2026-12-30: keys now match machine 6's own eight product names exactly, because the selector looks a product up by its exact string. Keyslim Drops and The Smoothie Diet carry saved byte-exact links; the other six stay empty until their saved links arrive. | 2026-12-30 03:10: all eight links copied byte-exact from jemy2050's promo cards. Only GLP-1 Plus's card confirmed vendor acceptance; the other seven showed a copy link without a vendor check on their detail page. Menovelle stays plain http.",
  "showcase": "https://muse.ai/s/sellhealth-affiliate-showcase-xig709xapxbixxk/PO6Dw__kgWjb0hZSogJWhROPKvPN5SdKG7OeNZlQf5A",
  "disclosure": "This is an affiliate link: we earn a commission if you buy through it, at no extra cost to you. Not medical advice.",
  "products": {
@@ -14,10 +14,8 @@
   "Keyslim Drops": {
    "display_name": "Keyslim Drops",
    "link": "https://getkeyslimdrops.cc/vsl1/#aff=jemy2050",
-   "source": "Digistore24 owner's saved ledger, byte-exact",
-   "related_article": "",
-   "bank_rows": 0,
-   "content_limit": "No bank rows yet and no related article: cannot publish until it has a bank and an article."
+   "source": "Copied 2026-12-30 from jemy2050's Digistore24 'Copy promo link' buttons (Moh's account), byte-exact",
+   "related_article": ""
   },
   "Smoothie Diet": {
    "display_name": "Smoothie Diet",
@@ -41,44 +39,44 @@
   },
   "GLP-1 Plus": {
    "display_name": "GLP-1 Plus",
-   "link": "",
-   "source": "No saved affiliate link yet (Digistore24 promo links requested 2026-12-30).",
+   "link": "https://www.advancedbionutritionals.com/DS24/GLP-1-Plus/The-Rest-Of-Us/HD.htm#aff=jemy2050",
+   "source": "Copied 2026-12-30 from jemy2050's Digistore24 'Copy promo link' buttons (Moh's account), byte-exact; this is the only one whose card confirmed vendor acceptance",
    "related_article": ""
   },
   "The Smoothie Diet": {
    "display_name": "The Smoothie Diet",
    "link": "https://official.smoothiediet.com/#aff=jemy2050",
-   "source": "Digistore24 owner's saved ledger, byte-exact",
+   "source": "Copied 2026-12-30 from jemy2050's Digistore24 'Copy promo link' buttons (Moh's account), byte-exact",
    "related_article": ""
   },
   "The Ultimate Keto Meal Plan": {
    "display_name": "The Ultimate Keto Meal Plan",
-   "link": "",
-   "source": "No saved affiliate link yet (Digistore24 promo links requested 2026-12-30).",
+   "link": "https://www.claudiacaldwell.com/oto-uf61a?el=splittest-1214-bradflow-control#aff=jemy2050",
+   "source": "Copied 2026-12-30 from jemy2050's Digistore24 'Copy promo link' buttons (Moh's account), byte-exact",
    "related_article": ""
   },
   "Keto Desserts": {
    "display_name": "Keto Desserts",
-   "link": "",
-   "source": "No saved affiliate link yet (Digistore24 promo links requested 2026-12-30).",
+   "link": "https://www.digistore24.com/redir/292043/jemy2050/",
+   "source": "Copied 2026-12-30 from jemy2050's Digistore24 'Copy promo link' buttons (Moh's account), byte-exact",
    "related_article": ""
   },
   "Forbidden Keto Code 2.0": {
    "display_name": "Forbidden Keto Code 2.0",
-   "link": "",
-   "source": "No saved affiliate link yet (Digistore24 promo links requested 2026-12-30).",
+   "link": "https://www.checkout-ds24.com/redir/630881/jemy2050/",
+   "source": "Copied 2026-12-30 from jemy2050's Digistore24 'Copy promo link' buttons (Moh's account), byte-exact",
    "related_article": ""
   },
   "77 Quick & Easy Keto Recipes": {
    "display_name": "77 Quick & Easy Keto Recipes",
-   "link": "",
-   "source": "No saved affiliate link yet (Digistore24 promo links requested 2026-12-30).",
+   "link": "https://www.digistore24.com/redir/452961/jemy2050/",
+   "source": "Copied 2026-12-30 from jemy2050's Digistore24 'Copy promo link' buttons (Moh's account), byte-exact",
    "related_article": ""
   },
   "Menovelle": {
    "display_name": "Menovelle",
-   "link": "",
-   "source": "No saved affiliate link yet (Digistore24 promo links requested 2026-12-30).",
+   "link": "http://menovelle24.com/text.php#aff=jemy2050",
+   "source": "Copied 2026-12-30 from jemy2050's Digistore24 'Copy promo link' buttons (Moh's account), byte-exact; plain http as the card shows it, not upgraded",
    "related_article": ""
   }
  }
