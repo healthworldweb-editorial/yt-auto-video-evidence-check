@@ -188,9 +188,11 @@
    "keyword": "lose belly fat",
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
-   "status": "pending",
+   "status": "used",
    "fits": true,
-   "fit_reason": "approved saved link held; one of machine 6's eight products"
+   "fit_reason": "approved saved link held; one of machine 6's eight products",
+   "used_at": "2026-12-30T00:32:44Z",
+   "video": "https://youtu.be/1XnZxi8yoVE"
   },
   {
    "id": "m6-ks-002",
