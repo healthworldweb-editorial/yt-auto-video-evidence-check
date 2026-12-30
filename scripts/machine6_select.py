@@ -104,15 +104,17 @@ def published_today_products(now=None):
     product against today's titles can never enforce one product per day -
     that is how Keyslim Drops published twice on 2026-12-30 (00:32:44Z and
     16:49:13Z). The publish log records the product of every upload, so the
-    rule reads that instead.
+    rule reads that instead. A row with no product key cannot be attributed, so
+    it sets unknown: the caller then halts rather than risk a repeat.
     """
     now = now or datetime.datetime.now(datetime.timezone.utc)
     day = now.astimezone(datetime.timezone.utc).date().isoformat()
     out = set()
+    unknown = False
     try:
         lines = LOG.read_text(encoding="utf-8").splitlines()
     except OSError:
-        return out
+        return out, False
     for line in lines:
         line = line.strip()
         if not line:
@@ -123,11 +125,15 @@ def published_today_products(now=None):
             continue
         if str(rec.get("at") or "")[:10] != day:
             continue
+        found = False
         for key in ("product", "product_key"):
             value = str(rec.get(key) or "").strip().lower()
             if value:
                 out.add(value)
-    return out
+                found = True
+        if not found:
+            unknown = True
+    return out, unknown
 
 
 def set_run(value):
@@ -177,7 +183,9 @@ def main():
     except OSError:
         recent = []
 
-    today_products = published_today_products()
+    today_products, unknown_today = published_today_products()
+    if unknown_today:
+        halt("today's publish log has a row with no product key; fail closed rather than risk a repeat")
     blocked = []
     chosen = None
     for entry in pending:
