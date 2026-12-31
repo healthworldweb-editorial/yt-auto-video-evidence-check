@@ -2,11 +2,11 @@
 """Machine 6 comment step.
 
 Posts the first comment in the contract order:
-  1. the approved link,
+  1. the approved link, alone and verbatim,
   2. the showcase,
   3. the related article (only when one exists),
   4. the disclosure last.
-Nothing is added to the description. A comment that cannot be posted is fatal:
+The description carries the disclosure as its last line and no link. A comment that cannot be posted is fatal:
 the video is set private and the step exits non-zero with a literal FAIL line.
 """
 import json
@@ -42,7 +42,17 @@ def api(url, body, headers, method="POST"):
 
 
 def comment_text(run):
-    parts = ["Official website: " + run["link"]]
+    """The comment, in contract order (term 5, restated by Nour 2026-12-31).
+
+    1. the approved link ALONE and verbatim - no label, no prefix, no wrapping,
+    2. the showcase line,
+    3. the related article, only when one exists,
+    4. the disclosure, last.
+    """
+    link = (run.get("link") or "").strip()
+    if not link:
+        raise ValueError("no approved link: contract term 5 says no link means no publish")
+    parts = [link]
     if run.get("showcase"):
         parts.append("See our full showcase of the products we cover here:\n" + run["showcase"])
     if run.get("related_article"):
@@ -98,4 +108,5 @@ def main():
     print("MACHINE6 COMMENT POSTED %s on https://youtu.be/%s" % (comment_id, video_id), flush=True)
 
 
-main()
+if __name__ == "__main__":
+    main()
