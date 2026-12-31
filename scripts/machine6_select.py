@@ -24,6 +24,8 @@ HALT = pathlib.Path("out/machine6-halt.txt")
 TODAY = pathlib.Path("out-today-titles.txt")
 LOG = pathlib.Path("content/machine6-log.jsonl")
 RECENT = pathlib.Path("out-recent-titles.txt")
+DEPOSIT = pathlib.Path("content/machine6-deposit.json")
+RECENT_WINDOW_HOURS = 24
 
 # Belt and braces on top of the bank's own fits flag: these shapes ask for a
 # health outcome or an ingredient amount we cannot back without a label panel.
@@ -97,18 +99,20 @@ def fits_limit(entry):
     return True, ""
 
 
-def published_today_products(now=None):
-    """Product keys already published today (UTC), from the committed log.
+def published_recent_products(now=None, window_hours=RECENT_WINDOW_HOURS):
+    """Product keys published inside the rolling window, from the committed log.
 
-    Titles are editorial and never contain the product name, so matching a
-    product against today's titles can never enforce one product per day -
-    that is how Keyslim Drops published twice on 2026-12-30 (00:32:44Z and
-    16:49:13Z). The publish log records the product of every upload, so the
-    rule reads that instead. A row with no product key cannot be attributed, so
-    it sets unknown: the caller then halts rather than risk a repeat.
+    Two rules, both learned the hard way. Titles are editorial and never contain
+    the product name, so matching a product against today's titles can never
+    enforce a repeat rule. And a per-UTC-day rule lets the same product publish
+    twice in 24 hours across midnight (Keyslim Drops did exactly that on
+    2026-12-30). So this reads the publish log and compares real timestamps
+    against a rolling window, not calendar days. A row with no product key and a
+    parseable timestamp inside the window cannot be attributed, so it sets
+    unknown and the caller halts rather than risk a repeat.
     """
     now = now or datetime.datetime.now(datetime.timezone.utc)
-    day = now.astimezone(datetime.timezone.utc).date().isoformat()
+    cutoff = now - datetime.timedelta(hours=window_hours)
     out = set()
     unknown = False
     try:
@@ -123,7 +127,14 @@ def published_today_products(now=None):
             rec = json.loads(line)
         except ValueError:
             continue
-        if str(rec.get("at") or "")[:10] != day:
+        stamp = str(rec.get("at") or "").strip()
+        try:
+            when = datetime.datetime.fromisoformat(stamp.replace("Z", "+00:00"))
+        except ValueError:
+            continue
+        if when.tzinfo is None:
+            when = when.replace(tzinfo=datetime.timezone.utc)
+        if when < cutoff:
             continue
         found = False
         for key in ("product", "product_key"):
@@ -134,6 +145,23 @@ def published_today_products(now=None):
         if not found:
             unknown = True
     return out, unknown
+
+
+def load_deposit():
+    """The deposited trial package, if one is present. Never raises."""
+    try:
+        raw = json.loads(DEPOSIT.read_text(encoding="utf-8"))
+    except OSError:
+        return None, "no deposited package"
+    except ValueError as exc:
+        return None, "deposited package unreadable (%s)" % type(exc).__name__
+    if not isinstance(raw, dict):
+        return None, "deposited package is not an object"
+    product = str(raw.get("product") or "").strip()
+    question = str(raw.get("question") or "").strip()
+    if not product or not question:
+        return None, "deposited package lacks product or question"
+    return raw, ""
 
 
 def set_run(value):
@@ -183,12 +211,45 @@ def main():
     except OSError:
         recent = []
 
-    today_products, unknown_today = published_today_products()
-    if unknown_today:
-        halt("today's publish log has a row with no product key; fail closed rather than risk a repeat")
+    recent_products, unknown_recent = published_recent_products()
+    if unknown_recent:
+        halt("the publish log has a row inside the last 24h with no product key; fail closed rather than risk a repeat")
     blocked = []
     chosen = None
-    for entry in pending:
+
+    # A deposited trial package decides product and question first; the bank
+    # is the fallback and only runs when the deposit is absent or invalid.
+    deposit, why = load_deposit()
+    if deposit:
+        product = str(deposit.get("product") or "").strip()
+        record = products.get(product) or {}
+        link = str(record.get("link") or deposit.get("link") or "").strip()
+        probe = {"question": deposit.get("question")}
+        allowed, reason = fits_limit(probe)
+        if not link:
+            blocked.append("deposit: no approved saved link for %s" % product)
+        elif not allowed:
+            blocked.append("deposit: %s is outside the label-and-terms limit (%s)" % (product, reason))
+        elif product.strip().lower() in recent_products:
+            blocked.append("deposit: %s already published inside the last 24h" % product)
+        else:
+            chosen = {"id": deposit.get("entry_id") or "deposit",
+                      "product": product,
+                      "question": str(deposit.get("question") or "").strip(),
+                      "keyword": str(deposit.get("question") or "").strip(),
+                      "status": "pending",
+                      "deposited": True}
+            chosen["_product"] = product
+            chosen["_display"] = str(record.get("display_name") or product)
+            chosen["_link"] = link
+            chosen["_showcase"] = str(record.get("showcase") or links.get("showcase") or "").strip()
+            chosen["_related"] = str(record.get("related_article") or "").strip()
+            chosen["_disclosure"] = str(links.get("disclosure") or "").strip()
+            print("MACHINE6 DEPOSIT the deposited package controls this run: %s / %s"
+                  % (product, chosen["question"]))
+    if chosen is None:
+        pass
+    for entry in ([] if chosen is not None else pending):
         product = str(entry.get("product") or "").strip()
         record = products.get(product) or {}
         link = str(record.get("link") or "").strip()
@@ -199,8 +260,8 @@ def main():
         if not link:
             blocked.append("%s: no approved saved link for %s" % (entry.get("id"), product))
             continue
-        if product and product.strip().lower() in today_products:
-            blocked.append("%s: %s already published today (publish log)" % (entry.get("id"), product))
+        if product and product.strip().lower() in recent_products:
+            blocked.append("%s: %s already published inside the last 24h (publish log)" % (entry.get("id"), product))
             continue
         if product and any(product.lower() in title for title in today):
             blocked.append("%s: %s named in a title published today" % (entry.get("id"), product))
