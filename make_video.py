@@ -460,9 +460,20 @@ if _pg: raise SystemExit("GATE FAIL: " + "; ".join(_pg))
 # 5. metadata file
 desc = str(meta["description"]).rstrip()
 if USE_LINKS:
+    # Contract term 5: the approved link belongs in the first comment only.
+    raise SystemExit("GATE FAIL: links must not enter the description (contract term 5)")
     _of = json.loads(os.environ["OFFERS_JSON"])
     desc += "\n\nOffers you can look at (affiliate links, we may earn a commission if you buy; no extra cost to you; check each offer page yourself):\n" + "\n".join(f"- {o['name']}: {o['link']}" for o in _of)
     desc += "\n\nAffiliate disclosure: links in this description are affiliate links, we may earn a commission."
+# Contract term 5 (Nour, 2026-12-31): the approved link lives in the first comment
+# only. The description carries the disclosure as its LAST line and no link.
+try:
+    if "scripts" not in sys.path:
+        sys.path.insert(0, "scripts")
+    from machine6_description import add_disclosure
+    desc = add_disclosure(desc, "content/machine6-links.json")
+except Exception as _e:
+    raise SystemExit("GATE FAIL: description disclosure: %s" % str(_e)[:160])
 meta_out = {"title": str(meta["title"])[:95], "description": desc,
             "tags": [str(t2)[:30] for t2 in meta.get("tags", [])][:12],
             "product": product["name"], "link": ""}
