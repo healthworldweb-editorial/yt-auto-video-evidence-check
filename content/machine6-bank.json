@@ -1472,9 +1472,11 @@
    "keyword": "how to make smoothie",
    "volume": null,
    "source": "machine6 bank 8 products (Claude 2026-12-29), source=trends",
-   "status": "pending",
+   "status": "used",
    "fits": true,
-   "fit_reason": "approved saved link held; one of machine 6's eight products"
+   "fit_reason": "approved saved link held; one of machine 6's eight products",
+   "used_at": "2026-12-31T10:57:19Z",
+   "video": "https://youtu.be/Un2v6JfKI1w"
   },
   {
    "id": "m6-smd-002",
