@@ -1,5 +1,8 @@
 import os, sys, json, base64, glob, shutil, subprocess, urllib.request, urllib.parse, urllib.error, wave, re, textwrap, random, time
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from scripts.machine6_geometry import verdict as geometry_verdict  # fail-closed tkhd gate
+
 OUT = "out"; os.makedirs(OUT, exist_ok=True)
 CLIPS = f"{OUT}/clips"; os.makedirs(CLIPS, exist_ok=True)
 KEY = os.environ.get("GEMINI_API_KEY", "")
@@ -344,6 +347,12 @@ def collect(queries, judge=True):
                 fn = f"{CLIPS}/{hit['id']}.mp4"
                 if not os.path.exists(fn): dl(url, fn)
                 seen.add(hit["id"])
+                gok, gwhy, gdet = geometry_verdict(fn)
+                log("GATE geometry:", "KEEP" if gok else "REJECT", hit["id"], q, "|", gwhy,
+                    "stamp=%sx%s" % (int(gdet.get("stamp", [0, 0])[0]), int(gdet.get("stamp", [0, 0])[1])),
+                    "decoded=%sx%s" % tuple(gdet.get("decoded", ["-", "-"])))
+                if not gok:
+                    rejected.append((q, "geometry:" + gwhy)); continue
                 mv = motion(fn)
                 if mv < MIN_CLIP_MOTION: log("GATE motion: dropped static clip", hit["id"], q, "%.2f" % mv); continue
                 ok, why = relevant(fn, q) if judge else (True, "soft fallback: motion+tag match only")
